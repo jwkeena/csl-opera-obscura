@@ -1857,6 +1857,18 @@ export const letters = [
         notes: null
     },
     {
+        id: "py85nr",
+        title: "Letter to Michael Longman (1955)",
+        printedIn: "C.S. Lewis, <i>The Collected Letters of C.S. Lewis, Volume III</i>, ed. Walter Hooper (London: HarperCollins)",
+        issueOrVolume: null,
+        pageRange: "682",
+        year: 2006,
+        monthAndDay: null,
+        textProvided: "[Michael Longman, the publisher at Longmans, wrote to Harry Blamires on 9 December 1955 quoting what Lewis had written to him about <i>Blessing Unbounded</i> when sent a copy: that he thought this last one definitely the best of the three, and that he admired]<br><br>the way in which he leads us time after time up the garden path; each time you think you’re in for a well-worn type of ridicule directed against a too-familiar target, and each time you find that the purpose is quite different.<br><br>[He also says]<br><br>The landscape is well done too and very economically. Annot was a dangerous figure to introduce, but I think he has succeeded. So, I hope, will the book.<br><br>[and he asks me to pass on his cordial good wishes. Incidentally he remarked that he thought that any opinion of his about the book, which we quoted in the advertisement, would put off as many people as it might attract, but I think in the present circumstances (even if it is true) that risk is justified.]",
+        type: "Letter",
+        notes: ["Lewis’s words survive only in Michael Longman’s letter to Harry Blamires of 9 December 1955 (then in Blamires’s possession), quoted in Walter Hooper’s editorial footnote (note 367)."]
+    },
+    {
         id: "hakd8a",
         title: "Letter to Mr. Kennedy (14 July 1949)",
         printedIn: "Edwin W. Brown with Dan Hamilton, <i>In Pursuit of C.S. Lewis: Adventures in Collecting His Works</i> (Indianapolis, IN: Proleptikos Press)",

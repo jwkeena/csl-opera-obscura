@@ -1567,6 +1567,43 @@ export const prose = [
         notes: ["Some quotations on 163-164 are from a 15 September 1942 letter by Eric Fenn.", "Most differences are simply contractions for speaking.", "The more significant were published in fuller form in the 1981 Anniversary Edition of <i>Mere Christianity</i>.", "This text has not yet been transcribed. If you would like to do so, let me know."]
     },
     {
+        id: "yzj4bp",
+        title: "Biographical Sketch of Edward Foord-Kelcey (c.1934 [<i>LP</i> XI:24-25])",
+        printedIn: "C.S. Lewis, <i>The Collected Letters of C.S. Lewis, Volume II</i>, ed. Walter Hooper (London: HarperCollins)",
+        issueOrVolume: null,
+        pageRange: "2 (note 3)",
+        year: 2004,
+        monthAndDay: null,
+        textProvided: "A common love of Scott and Johnson was the ground on which we met … These, with Shakespeare and Carlyle, were the constant themes of his talk… As a man of letters his range was not very wide—of poetry, for example, he knew little—nor was his judgement above the ordinary: but he was always worth listening to for the intensity of his gusto, and his chuckles and ecstatic repetition.",
+        type: "Prose",
+        notes: []
+    },
+
+    {
+        id: "77gb8u",
+        title: "Runic Christmas Gift for Laurence Harwood (1947)",
+        printedIn: "C.S. Lewis, <i>The Collected Letters of C.S. Lewis, Volume II</i>, ed. Walter Hooper (London: HarperCollins)",
+        issueOrVolume: null,
+        pageRange: "820 (notes 129, 132, 133)",
+        year: 2004,
+        monthAndDay: null,
+        textProvided: "A iule gift<br><br>Nativity tr[i]bute<br><br>If iou know the Greek alfabet iou can see that it and the English and the runic all come origim[n]alli from the same thing.",
+        type: "Prose",
+        notes: []
+    },
+    {
+        id: "4crdsd",
+        title: "The Ham Testimonial (1948)",
+        printedIn: "C.S. Lewis, <i>The Collected Letters of C.S. Lewis, Volume II</i>, ed. Walter Hooper (London: HarperCollins)",
+        issueOrVolume: null,
+        pageRange: "839",
+        year: 2004,
+        monthAndDay: null,
+        textProvided: "The undersigned, having just partaken of your ham, have drunk your health.",
+        type: "Prose",
+        notes: ["The holograph survives in the Bodleian Library (MS. Eng. Lett. C.220/1, fol. 86)."]
+    },
+    {
         id: "sbb2qh",
         title: "Note on a paper by J.O. Reed (June 1950)",
         printedIn: "Joel D. Heck, <i>Irrigating Deserts: C.S. Lewis on Education</i> (St. Louis, MO: Concordia)",

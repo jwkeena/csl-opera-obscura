@@ -21,7 +21,7 @@ class AboutModal extends Component {
                     </div>
                     </div>
                 </a>
-                    <p className="subHeader center-align"><b><a href="https://jwkeena.github.io/" target="_blank" rel="noopener noreferrer" title="See my portfolio">last updated 10.26.26 · By Justin Keena</a></b></p>
+                    <p className="subHeader center-align"><b><a href="https://jwkeena.github.io/" target="_blank" rel="noopener noreferrer" title="See my portfolio">last updated 12.02.26 · By Justin Keena</a></b></p>
                 <div 
                     ref={ (modal) => {this.modal = modal} }
                     id="about"
@@ -86,7 +86,7 @@ class AboutModal extends Component {
                             <li>1962 - <i>They Asked for a Paper: Papers and Addresses</i></li>
                         </ol>
 
-                        <p>iii. Has not been published in any anthology or collection of stories, poems, essays or letters edited by Walter Hooper (except for letters omitted from <i>Collected Letters</i>): i.e., does not appear as any piece in</p>
+                        <p>iii. Has not been published as a discrete piece in any anthology or collection of stories, poems, essays or letters edited by Walter Hooper (except for letters omitted from <i>Collected Letters</i>, and any piece that survives only inside Hooper’s editorial apparatus, quoted in a footnote or preface): i.e., does not appear as any piece in</p>
                         
                         <ol>
                             <li>1966 - <i>Studies in Medieval and Renaissance Literature</i></li>

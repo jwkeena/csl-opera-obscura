@@ -40,18 +40,6 @@ export const blurbs = [
         notes: ["The dust jacket for this edition does not contain any comment by Lewis, nor does that of the American edition (New York: Pellegrini & Cudahy, 1952).", "The same endorsement also appeared two weeks later in <i>The Daily Telegraph & Morning Post</i> (25 May 1951), 6, and twice in <i>The Observer</i> (13 May 1951), 4, and (17 June 1951), 4."]
     },
     {
-        id: "w8hfyf",
-        title: "Blurb for Nancy Wilson Ross, <i>Time’s Corner</i> (London: Collins, 1953)",
-        printedIn: "<i>The Observer</i>",
-        issueOrVolume: null,
-        pageRange: "7",
-        year: 1951,
-        monthAndDay: "16 August",
-        textProvided: "I enjoyed it greatly[.]",
-        type: "Blurb",
-        notes: ["This text is from an unpublished letter to Ross (25 October 1952) in the Nancy Wilson Ross Papers (Box 24.2, Series I, Subseries A), Harry Ransom Center, The University of Texas at Austin. Ross had written to Lewis on 5 October 1952, sending him a copy of <i>Time’s Corner,</i> and telling him of the origin of its title, which is a phrase from <i>Perelandra.</i>"]
-    },
-    {
         id: "gn9drn",
         title: "Blurb for a Religious of C.S.M.V., <i>The Coming of the Lord: A Study in the Creed</i>",
         printedIn: "A Religious of C.S.M.V., <i>The Coming of the Lord: A Study in the Creed</i> (London: A.R. Mowbray)",
@@ -62,6 +50,18 @@ export const blurbs = [
         textProvided: "I am delighted with <i>The Coming of the Lord</i>: delighted, excited, and most grateful. I think it is the best book the author has yet done, and the best theological book by any one I have read for a long time […] A lovely little book.",
         type: "Blurb",
         notes: ["Reprinted in <i>Remembering C.S. Lewis: Recollections of Those Who Knew Him</i>, 3rd edition, ed. James T. Como (San Francisco: Ignatius, 2005), 469, item G40, with minor punctuation differences.","The text is ultimately based on a letter to Sister Penelope CSMV, 4 January 1953, found in <i>CL</i> 3:316-318: “I am simply <i>delighted</i> with <i>The Coming of the Lord</i>; delighted, excited, and most grateful. I think it is the best book you have yet done, and the best theological book by anyone I have read for a long time. (You are, among other things, the only person I ever meet who gives me real light on the Old Testament.) …[318] Anyway, it is a lovely little book. I am very much in your debt.”"]
+    },
+    {
+        id: "w8hfyf",
+        title: "Blurb for Nancy Wilson Ross, <i>Time’s Corner</i> (London: Collins, 1953)",
+        printedIn: null,
+        issueOrVolume: null,
+        pageRange: null,
+        year: 1953,
+        monthAndDay: null,
+        textProvided: "I enjoyed it greatly[.]",
+        type: "Blurb",
+        notes: ["This text is from an unpublished letter to Ross (25 October 1952) in the Nancy Wilson Ross Papers (Box 24.2, Series I, Subseries A), Harry Ransom Center, The University of Texas at Austin. Ross had written to Lewis on 5 October 1952, sending him a copy of <i>Time’s Corner,</i> and telling him of the origin of its title, which is a phrase from <i>Perelandra.</i>"]
     },
     {
         id: "qvme49",
