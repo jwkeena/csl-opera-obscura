@@ -196,7 +196,7 @@ a **Build check** (`npm ci` + `npm run build` in `bibliography/`, `CI=false` so 
 fail it) and an **Auto-merge** job that is `needs: build` and does `gh pr merge --merge
 --delete-branch`. Net effect: a bump that still builds is merged automatically; a bump that breaks
 the build is left open for manual review. It does **not** deploy — deployment stays manual (§9).
-Lessons, each from a real incident (2026-10-26):
+Lessons, each from a real incident (2026-10-26 unless noted):
 
 - **⚠ CI's npm must be ≥ the npm that generated the lockfile, or *every* auto-merge silently fails.**
   `package-lock.json` is generated locally with **npm 11** (this machine runs **Node 24**, which
@@ -212,6 +212,13 @@ Lessons, each from a real incident (2026-10-26):
   Dependabot PR whose build fails (or whose branch is stale) still merges via the normal green
   "Merge pull request" button; the failing check is advisory. (That's how #42/#43 were merged while
   the npm bug was still unfixed.)
+- **The Auto-merge job can fail at the merge step even when the Build check passes** (2026-12-02,
+  PR #54 — terser 5.44.1→5.51.4). When several Dependabot PRs merge in the same window, the base
+  branch moves under the job's `gh pr merge --merge`, which then exits non-zero (~5s) and leaves the
+  PR **open** with a green Build check and a red Auto-merge check. This is **not** a broken bump: the
+  failing Auto-merge check is advisory (not required), so the PR still merges via the normal green
+  "Merge pull request" button — that's how #54 was merged — or `@dependabot recreate` rebuilds the
+  branch onto current `master` and re-runs the workflow, which auto-merges it.
 - **To nudge a stuck Dependabot PR, prefer `@dependabot recreate` over `@dependabot rebase`.** When
   several Dependabot PRs are open at once, `@dependabot rebase` comments can be silently dropped
   under load (observed: one of three rebased and auto-merged, the other two were ignored 15+ min
