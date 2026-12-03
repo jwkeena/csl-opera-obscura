@@ -60,7 +60,7 @@ export const letters = [
         monthAndDay: "4 February",
         textProvided: "It would perhaps be going too far to say that British prisoners of war can now read the Oxford Honours School of English in their camps. But they can do something like it. The exact steps by which what was originally envisaged as advice for private study and even recreational reading became the syllabus for something like an honours course on the university model need not be recapitulated. The initiative came from the prisoners. Miss Herdman and I met their wishes by arranging an examination. A number of scholars offered their services as unpaid examiners, and the German authorities consented to allow the forwarding of the prisoners’ answers. Finally academic recognition was obtained and a decree has handed over to the Board of the Faculty of English at Oxford the duty of nominating examiners. It has not been possible to offer a degree as the result of this examination. The candidates will be admitted to it without any preliminary examinations, and, of course, they will lack matriculation and residence. The papers will, however, be set and marked according the honours standards (though of course with an eye to certain inevitable limitations of reading) and it is hoped that a good class in this examination, backed by a good report from the examiners, will have a definite practical value after the war. On the cultural side I anticipate, along with much bad work, answers of real interest, for I believe that the necessary restriction on bulky works of criticism, literary history, and apparatus, by forcing the students to concentrate on the texts and to digest them more thoroughly and, above all, to find in one great author their chief commentary on another, may have certain positive advantages over the normal procedure.",
         type: "Letter",
-        notes: ["In Walter Hooper’s fourth and final bibliography this letter is incorrectly stated to be reprinted in the Supplement of <i>CL</i> 3. See Hooper, “A Bibliography of the Writings of C.S. Lewis” in <i>Remembering C.S. Lewis: Recollections of Those Who Knew Him,</i> 3<sup>rd</sup> edition, ed. James T. Como (San Francisco: Ignatius, 2005), 464, item G9."]
+        notes: ["In Walter Hooper’s fourth and final bibliography this letter is incorrectly stated to be reprinted in the Supplement of <i>CL</i> 3. See Hooper, “A Bibliography of the Writings of C.S. Lewis” in <i>Remembering C.S. Lewis: Recollections of Those Who Knew Him,</i> 3<sup>rd</sup> edition, ed. James T. Como (San Francisco: Ignatius, 2005), 464, item G9.", "Ethel Herdman, head of the Educational Books Section, British Red Cross POW Department."]
     },
     {
         id: "pvmfcn",
@@ -84,7 +84,7 @@ export const letters = [
         monthAndDay: "19 November",
         textProvided: "CHURCH PARADE<br><br>Sir,—The correspondence in your columns about church parades in the Services emboldens me to protest, both as a citizen and a Christian, against what I consider an even greater evil— church parades in the Home Guard. As a citizen, I submit that the members of the Home Guard made a voluntary sacrifice of their leisure at a time when the country was in extreme danger. Since then their service has been made compulsory and their leisure further encroached upon. Both these evils are borne with patience because they are taken as necessary evils. But what shadow of right can the State pretend for using the power it has thus acquired over them to compel them to go to church? Or in what spirit are we to suppose that a man who has lost his Sunday morning for an object which he understands and approves will see his Sunday evening also taken from him for an object which was never even mentioned when he first became a Home Guard? As a Christian, I submit that such interferences with the private life of the Home Guard are calculated to harden ordinary English indifference into fierce anticlericalism of the Continental type. Angry men do not reason clearly. They will transfer to the Church itself the resentment they justly feel for the busy-body who has marched them to it. Some of them no doubt are Christians. But why should a Christian by entering the Home Guard be deprived of the right to go to the church and service he chooses with his own wife and children, or be forced to the difficult exercise of praying amidst a crowd of comrades either bitterly resentful or (worse still) contemptuously patient? War demands compulsions; all the more reason to guard against gratuitous compulsions which it does not demand. By the mere act of putting on uniform men should not be reduced to the status of toy soldiers, moved about for the mere amusement of their owners.<br><br>Yours faithfully,<br>C.S. LEWIS<br>Magdalen College, Oxford",
         type: "Letter",
-        notes: null
+        notes: ["See Lewis’s “Answers to Questions on Christianity” (1944), #15, in <i>God in the Dock: Essays on Theology and Ethics</i>, ed. Walter Hooper (Grand Rapids: Eerdmans, 1970), p. 61."]
     },
     {
         id: "u3mzd4",
@@ -231,7 +231,7 @@ export const letters = [
         monthAndDay: "28 February",
         textProvided: "Thank you for sending me your article, which is at once terrifying and consoling, and always of absorbing interest. Alas! I do not find any of it “inconceivable”. I wish it were more widely known to the fools in the free countries who still rally with Bolshevism.<br><br>With all good wishes to yourself, yours sincerely,<br><br>C.S. Lewis.",
         type: "Letter",
-        notes: ["<i>Meie Kudu</i> was a weekly newspaper for Estonian immigrants in Australia, published in Sidney. In a short article with the headline “TO THE FOOLS IN THE FREE COUNTRIES” this letter is printed after the introductory lines: “A copy of our article ‘Religion in Soviet Russia’ (No. 51, 1951 and no. 1, 1952) was sent to Professor C.S. LEWIS, Fellow Magdalene College, Oxford, England, and well-known author of famous books, such as ‘Abolition of Man’ and ‘The Screwtape Letters’. Now Prof. Haljaspõld has had a very encouraging reply which reads as follows: …”"]
+        notes: ["<i>Meie Kudu</i> was a weekly newspaper for Estonian immigrants in Australia, published in Sidney. In a short article with the headline “TO THE FOOLS IN THE FREE COUNTRIES” this letter is printed after the introductory lines: “A copy of our article ‘Religion in Soviet Russia’ (No. 51, 1951 and no. 1, 1952) was sent to Professor C.S. LEWIS, Fellow Magdalene College, Oxford, England, and well-known author of famous books, such as ‘Abolition of Man’ and ‘The Screwtape Letters’. Now Prof. Haljaspõld has had a very encouraging reply which reads as follows: …” See https://bit.ly/2S72UCq; the two articles referred to are also found in this online source."]
     },
     {
         id: "mqh4dn",
@@ -255,7 +255,7 @@ export const letters = [
         monthAndDay: "29 June",
         textProvided: "To the Editor of The Daily Telegraph<br><br>Sir—I was one (probably) of thousands who rejoiced to read that Lord Goddard had rescued an innocent girl from illegal detention (with forced labour, she says) inflicted by certain magistrates at the instance of Surrey County officials.Two points call for attention. One is that a servant of the N.S.P.C.C. seems to have aided this cruelty. I hope, and expect, that the society will publish either a satisfactory defence or an unambiguous repudiation of his conduct, with an assurance that he has been talked to in a fashion that will leave him no stomach to repeat it.<br><br>The other is that it is not enough that tyranny, cruelty and presumption should be frustrated when reach (how often do they!) the notice of the Lord Chief Justice. We want safeguards against their recurrence.<br><br>There is no sign that these magistrates and officials are to be punished or their claws to be clipped; they have not even been exposed by the publication of their names to general execration.<br><br>I write in no vindictive spirit. If anything still undisclosed can put their behaviour in a better light I shall hear it with relief. If mild rather than severe methods will suffice to recall them to justice and humanity, so much the better. But one way or other society must be protected from them.<br><br>Yours faithfully,<br>C.S. Lewis.<br>Magdalene College, Cambridge.",
         type: "Letter",
-        notes: null
+        notes: ["National Society for the Prevention of Cruelty to Children."]
     },
     {
         id: "p5a5se",
@@ -318,7 +318,7 @@ export const letters = [
         monthAndDay: "December",
         textProvided: "3 Oct. 63<br>The Kilns,<br>Headington Quarry,<br>Oxford<br><br>Dear Mr. Meškys<br><br>By all means use the poem as far as I am concerned: but I expect you need <i>Punch’s</i> permission as well.<br><br>I fear Numinor (=Atlantis) is the only point at which there is a tie between Tolkien’s mythology and mine. When you’ll get any more in print from him, Lord knows. You see, he is both a procrastinator & a perfectionist. You have no idea with what laborious midwifery we got the <i>Lord of the Rings</i> out of him!<br><br>I’d write more if I were not rather ill. <br><br>Yours sincerely<br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["An American science fiction magazine edited by Ed Meškys from 1962 until 1998.", "“The End of the Wine”, first published in <i>Punch</i>, 3 December 1947, reprinted along with the present letter, and later reprinted with revisions as “The Last of the Wine” in Lewis’s <i>Collected Poems</i> (1994)."]
     },
     {
         id: "n5s2pu",
@@ -426,7 +426,7 @@ export const letters = [
         monthAndDay: "19 October",
         textProvided: "<i>Magdalene College, Cambridge</i> <br>2 December 1962<br><br>Dear Mr. Higgins<br><br>1. Surely I never questioned the “legitimacy” of mythopoeia—only the propriety of classifying the art which it belonged to as “Literature.”<br><br>2. The Narnian books are not as much allegory as supposal. “Suppose there were a Narnian world and it, like ours, needed redemption. What kind of incarnation and Passion might Christ be supposed to undergo <i>there</i>?”<br><br>3. Only after Aslan came into the story—on His own; I never called Him—did I remember the scriptural “Lion of Judah.”[435]<br><br>4. No. I never met Chesterton. I suppose the same affinity which made me like him made us both like Macdonald.<br><br>5. I turned to fairy tales because that seemed the form which certain ideas and images in my mind seemed to demand; as a man might turn to fugues because the musical phrases in his head seemed to be “good fugue subjects.”<br><br>6. When I wrote <i>The Lion</i> I had no notion of writing the others.<br><br>7. Writing “juveniles” certainly modified my habits of composition. Thus (<i>a</i>) It imposed a strict limit on vocabulary (<i>b</i>) excluded erotic love (<i>c</i>) cut down reflective and analytical passages (<i>d</i>) led me to produce chapters of nearly equal length, for convenience in reading aloud. All these restrictions did me great good — like writing in a strict metre. <br><br>Yes. I get wonderful letters from children in U.S.A. and elsewhere. <br><br>Yours sincerely,<br><br>C.S. Lewis",
         type: "Letter",
-        notes: ["Higgins’s essay was reprinted in <i>Horn Book Reflections: On Children’s Books and Reading</i> (Boston, 1969), 230-237.", "A portion of this letter was printed in C.S. Lewis, <i>Letters of C.S. Lewis,</i> ed., with a memoir, by W.H. Lewis (London: Geoffrey Bles, 1966), 307 as addressed “To an Enquirer.”"]
+        notes: ["Higgins’s essay was reprinted in <i>Horn Book Reflections: On Children’s Books and Reading</i> (Boston, 1969), 230-237.", "A portion of this letter was printed in C.S. Lewis, <i>Letters of C.S. Lewis,</i> ed., with a memoir, by W.H. Lewis (London: Geoffrey Bles, 1966), 307 as addressed “To an Enquirer.”", "www.hbook.com/1966/10/vhe/authors-illustrators-v/a-letter-from-c-s-lewis"]
     },
     {
         id: "2w33qd",
@@ -486,7 +486,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "17 September 1963<br>What a pleasant change to get a letter which does not say the conventional things!<br><br>I was unexpectedly revived from a long coma—and perhaps the almost continuous prayers of my friends did it—but it would have been a luxuriously easy passage and one almost (but <i>nella sua voluntade e nostra pace</i>) regrets having the door shut in one’s face. Ought we to honor Lazarus rather than Stephen as the protomartyr? To be brought back and all one’s dying to do <i>again</i> was rather hard.<br><br>If you die first, and if “prison visiting” is allowed, come down and look me up in Purgatory.<br><br>It <i>is</i> all rather fun—solemn fun—isn’t it?.",
         type: "Letter",
-        notes: ["Reprinted in C.S. Lewis, <i>Letters of C.S. Lewis,</i> edited, with a memoir, by W.H. Lewis, revised and enlarged edition, ed. Walter Hooper (London: Fount Paperbacks, 1988), 508-509."]
+        notes: ["Reprinted in C.S. Lewis, <i>Letters of C.S. Lewis,</i> edited, with a memoir, by W.H. Lewis, revised and enlarged edition, ed. Walter Hooper (London: Fount Paperbacks, 1988), 508-509.", "“In His will is our peace.”"]
     },
     {
         id: "n998cy",
@@ -510,7 +510,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "P.S. I shd warn you that I am very bad at German and this has doubtless influenced my choice of reading.<br><br>I suppose you will have access to a complete Aristotle wherever you are working? He is often useful.",
         type: "Letter",
-        notes: ["The rest of the letter can be found in <i>CL</i> 1:140-143.", "Reprinted in C.S. Lewis, <i>Letters of C.S. Lewis,</i> edited, with a memoir, by W.H. Lewis, revised and enlarged edition, ed. Walter Hooper (London: Fount Paperbacks, 1988), 477."]
+        notes: ["The rest of the letter can be found in <i>CL</i> 1:140-143.", "Reprinted in C.S. Lewis, <i>Letters of C.S. Lewis,</i> edited, with a memoir, by W.H. Lewis, revised and enlarged edition, ed. Walter Hooper (London: Fount Paperbacks, 1988), 477.", "CL2, 140-143."]
     },
     {
         id: "7saukm",
@@ -630,7 +630,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "My dear Tolkien, <br><br>Just a line to say that I sat up late last night and have read the <i>Geste</i> as far as to where Beren and his gnomish allies defeat the patrol of orcs above the sources of the Narog and disguise themselves in the <i>rēaf.</i> I can quite honestly say that it is ages since I have had an evening of such delight: and the personal interest of reading a friend’s work had very little to do with it. I should have enjoyed it just as well as if I’d picked it up in a bookshop, by an unknown author. The two things that come out clearly are the sense of reality in the background and the mythical value: the essence of a myth being that it should have no taint of allegory to the maker and yet should <i>suggest</i> incipient allegories to the reader. So much at the first flush. Detailed criticisms (including grumbles at individual lines) will follow.<br><br>Yours,<br><br>C.S. Lewis",
         type: "Letter",
-        notes: ["This letter also appears, with the salutation and closing sentences cut, in J.R.R. Tolkien, <i>The Lays of Beleriand,</i> ed. Christopher Tolkien (London: George Allen & Unwin; Boston: Houghton-Mifflin), 150-151."]
+        notes: ["This letter also appears, with the salutation and closing sentences cut, in J.R.R. Tolkien, <i>The Lays of Beleriand,</i> ed. Christopher Tolkien (London: George Allen & Unwin; Boston: Houghton-Mifflin), 150-151.", "Old English: “garments, weapons, taken from the slain”."]
     },
     {
         id: "agc5jp",
@@ -642,7 +642,7 @@ export const letters = [
         monthAndDay: "July",
         textProvided: "Magdalen College, Oxford <br>Dec 4th 1938<br><br>Mr. N Bradshaw was my pupil while reading for the Final Honour School of English Language and Literature. He is a man of untiring industry and I think he came a little stale and tired to the examination, in which, nevertheless, he was at the <i>top</i> of the Second Class. His scholarship is accurate and sensitive and he is sufficient of a musician and musical historian to illuminate his literary studies from that neglected angle. He is a <i>very</i> agreeable man to work with and I can recommend him unreservedly<br><br>C.S. Lewis<br>Fellow & Tutor of Magdalen",
         type: "Letter",
-        notes: ["Holograph reprinted along with a transcript in the same journal, no. 11 (November 1979), 2.", "Reprinted in Stephen Schofield, <i>In Search of C.S. Lewis</i> (Bridge Publishing, 1983), 17-18."]
+        notes: ["Holograph reprinted along with a transcript in the same journal, no. 11 (November 1979), 2.", "Reprinted in Stephen Schofield, <i>In Search of C.S. Lewis</i> (Bridge Publishing, 1983), 17-18.", "A reference to the occasion described in <i>English Literature in the Sixteenth Century</i>, p. 222. In 1935 Bradshaw brought a recorder to a tutorial to play the tune of what had seemed to Lewis a “very dry and colourless” poem; the poem “came dancing into life”."]
     },
     {
         id: "uzz9nd",
@@ -690,7 +690,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "I’m not a fundamentalist in the direct sense: one who starts out by saying, “Everything we read is literal fact.” The presence of an allegorical or mystical element in <i>Genesis</i> was recognized by St. Jerome. Origen held <i>Job</i> to be a moral fable not a history. There is nothing new about such interpretation. But I often agree with the Fundamentalists about particular passages whose literal truth is rejected by many moderns. I reject nothing on the grounds of its being miraculous. I accept the story of the Fall, and I don’t see what the findings of the scientists can say either for or against it. You can’t see for looking at skulls and flint implements whether Man fell or not. But the question of the Fall seems to me quite independent of the question of evolution. I don’t mind whether God made Man out of earth or whether “earth” merely means “previous material of some sort.” If the deposits make it probable that man’s physical ancestors “evolved,” no matter. It leaves the essence of the Fall itself intact. Don’t let us confuse physical development with spiritual.",
         type: "Letter",
-        notes: ["In the Ignatius Press 2004 reprint, this letter can be found on page 83.", "Given his other writings, in the phrase “mystical element in Genesis,” Lewis probably actually wrote “mythical.”"]
+        notes: ["In the Ignatius Press 2004 reprint, this letter can be found on page 83.", "Given his other writings, in the phrase “mystical element in Genesis,” Lewis probably actually wrote “mythical.”", "In view of similar remarks elsewhere in Lewis’s writings, it seems likely that he actually wrote <i>mythical</i> rather than “mystical”."]
     },
     {
         id: "6r6vcu",
@@ -822,7 +822,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[On political thought:]<br><br>The subject, after a little reading, can be practised all day long. Start from your own political views and regard every theory either as a welcome ally or an enemy you’ll have to circumvent (that makes you remember them). When you hear people arguing politics, listen, and try to see what theories are unconsciously implied in their remarks (“that fellow is a pure Aristotelian though he doesn’t know it”).",
         type: "Letter",
-        notes: null
+        notes: ["“An undergraduate assigned to {Lewis} for tutoring in political thought … He sent the new pupil a detailed advance reading list … with characteristically helpful comments” (Hart, 80-81)."]
     },
     {
         id: "een9fm",
@@ -906,7 +906,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[Offering her some money for legal expenses which she accepts as a loan, Lewis insists that it would not run to]<br><br>“several” hundred pounds, for that would be unfair to other claimants.",
         type: "Letter",
-        notes: ["Reprinted in the UK edition of this book: William Griffin, <i>C.S. Lewis: The Authentic Voice</i> (Tring: Lion Publishing, 1988), 311."]
+        notes: ["Reprinted in the UK edition of this book: William Griffin, <i>C.S. Lewis: The Authentic Voice</i> (Tring: Lion Publishing, 1988), 311.", "See preceding letter in CL3, 193."]
     },
     {
         id: "7ys8uw",
@@ -918,7 +918,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "I cannot quite understand why the errors of Rome occupy your mind so much. Have you asked yourself what exactly is your motive for dwelling on the matter so much? Are you defending some particular person from joining the R.C.s? Are you hoping to convert some R.C. to Protestantism? <br><br>One wants to be very careful, you know! The Devil loves drawing our attention away from our own duties and our own sins into the evil pleasure of working on some traditional enemy—the pope, the Communists, the Fascists. He hopes to produce in us all the worst pleasures—the pleasures of hatred and self-righteousness …I don’t say this is your case (I know it has often been mine), but I do say “Take care”. Your enemy is very old and very clever. And he has many assistants—in the newspaper, in the popular gossip, in the traditions of the society one lives in.",
         type: "Letter",
-        notes: ["Reprinted in the UK edition of this book: William Griffin, <i>C.S. Lewis: The Authentic Voice</i> (Tring: Lion Publishing, 1986), 295."]
+        notes: ["Reprinted in the UK edition of this book: William Griffin, <i>C.S. Lewis: The Authentic Voice</i> (Tring: Lion Publishing, 1986), 295.", "Griffin writes “J.” for “L.” See Lewis’s letters to Mrs. Jones in CL2 and CL3; also a reference to her in CL3, 219, note 167."]
     },
     {
         id: "mktp8c",
@@ -1062,7 +1062,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Mr. E. Russell Bentley of University College has been my pupil while reading for the Final Honour School of English Language and Literature. I regard him as one of the two best pupils I have had in a tutorial experience of thirteen years. His knowledge is very great, for a young man, and is at present very evenly distributed over the whole field from <i>Beowulf</i> to Auden, and he has a real interest, not very common among our students, in the general theory and presuppositions of criticism. As my pupil he has needed very little teaching in the ordinary sense, for he has always been able to find out for himself anything he wanted to know. This has enabled us to devote our tutorial hours mainly to discussion; in which I found him, though a good tempered, a formidable dialectician. I have no doubt at all that if he is given the opportunity he will one day make contributions of the highest distinction to our subject.<br><br>C.S. Lewis, March 12th 1938 <br>P.T.O.<br><br>I had forgotten to add that I know nothing of his character but what is good and that, socially, he is very agreeable. I have been present both when he was the chief talker and when he was the most silent member of the party: in both <i>rôles</i> he seemed to fit in equally well.<br><br>C.S.L.",
         type: "Letter",
-        notes: null
+        notes: ["Published as a holograph. Bertin in his Preface to this volume notes that Lewis’s “appreciation of his student charge is prescient”. See also 4004??, below. Lewis wrote yet another appreciation of Bentley as a preface to Bentley’s study <i>The Cult of the Superman: A study of the idea of heroism in Carlyle and Nietzsche, with notes on other hero-worshippers of modern times</i> (1947)."]
     },
     {
         id: "39pmar",
@@ -1122,7 +1122,7 @@ export const letters = [
         monthAndDay: "June",
         textProvided: "Magdalen, Oxford<br>Dec. 5th 1940<br><br>Dear Chambers<br><br>Thank you very much indeed. To praise one’s seniors seems almost impudent, but I must take the liberty of saying that you are for me almost the only critic on Shakespeare who really helps. In this paper or in the one on Measure for Measure, every point seems quite unanswerable, with the single exception of ll. 46-47 where I don’t see clearly what you mean. Time after time I find myself saying “Why didn’t I see that before?” and it is all really about the play; not about Shakespeare’s life, or influence, or bibliography, or boy actors or all the rest of the side-tracks. I hope there is more and more to come; for I think this is turning out to be the most important work you have done on anyone and the most important work anyone has done on Shakespeare […]<br><br>Tolkien’s second boy is in the army, but is trying to transfer to the R.A.F. When I said to the father that I was sorry to hear it, he replied “Everyone else who joins it is equally precious to someone”. Wrenn has been to see me recently, fresh from the bombardment of Bristol; he was rather drooping before but this seems to have made him ten years younger. He is carrying on with hardly any books and finds the spoken word coming into its own again. It led him and me to wonder whether the present destruction of libraries will really be an unmixed evil. One never knows.<br><br>I am reading the Andreas for my private delectation. Why was I never told how good it is? There is one line that deserves to be as well known as Roland’s paien unt tort: indeed it is more profound–sorgum geswenced, sigore gewyroðod.<br><br>That’s the stuff, isn’t it? With very many thanks,<br><br>Yours,<br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["A quarterly journal devoted to the study of Thomas More."]
     },
     {
         id: "bb6swy",
@@ -1290,7 +1290,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Dear Tollers,<br><br>Breckman has sent me a copy of the A[dventures]. of T[om]. B[ombadil]. and I have explained to him why I think the “word” from me which he asked for wd. probably do the book no good and might do it harm. The public—little dreaming how much you dislike my work, bless you!—regard us as a sort of firm and wd. only laugh at what wd. seem to them mutual back-scratching.",
         type: "Letter",
-        notes: null
+        notes: ["Wilson notes that this letter is (or was) in the possession of Christopher Tolkien."]
     },
     {
         id: "vp73mq",
@@ -1350,7 +1350,7 @@ export const letters = [
         monthAndDay: "March",
         textProvided: "“Do I agree that the theory of evolution, its truth or falsehood, is of fundamental importance to the Xtian faith?” This question can have several senses, in some of which the answer <i>yes</i> wd. most seriously misrepresent my position. I believe that Man has fallen from the state of innocence in which he was created: I therefore disbelieve in any theory wh. contradicts this. It is not yet obvious to me that all theories of evolution do contradict it. When they do not, it is not my business to pronounce on their truth or falsehood. My “message” on any biological theorem wh. does not contradict (or wh. I, with my imperfect [30] process of reasoning, do not <i>perceive to contradict</i>) the Creed, is not “equivocal” but non-existent: just as my message about the curvature of space is not equivocal but non-existent. Just as my belief in my own immortal & rational soul does not oblige or qualify me to hold a particular theory of the pre-natal history of my embryo, so my belief that Men in general have immortal & rational souls does not oblige or qualify me to hold a theory of their pre-human organic history—if they have one.",
         type: "Letter",
-        notes: ["Reprinted in <i>CSL: the Bulletin of the New York C.S. Lewis Society,</i> vols. 321-322 (July-Aug 1996), 9-14."]
+        notes: ["Reprinted in <i>CSL: the Bulletin of the New York C.S. Lewis Society,</i> vols. 321-322 (July-Aug 1996), 9-14.", "CL2 and CL3 contain a total of five letters to Acworth. Ferngren & Numbers 1996 quote from these five and also from three others, which are included in the present compilation. In August 2012, the BBC reported the donation to Queen’s University Belfast of ten letters from Lewis to Acworth: www.bbc.com/news/uk-northern-ireland-19312326."]
     },
     {
         id: "tq4k4u",
@@ -1542,7 +1542,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "What do you think of the following alliterative lines—as metre: the matter is unintelligible out of its context (After that you are pretty well bound to find something in it?)",
         type: "Letter",
-        notes: ["The note refers to Lewis’s poem “Artless and Ignorant.”"]
+        notes: ["The note refers to Lewis’s poem “Artless and Ignorant.”", "Lewis lived at Hillsboro from August 1, 1922 to October 10-11, 1930. Therefore, the year he wrote this letter could be any year from 1923 to 1930. Both Lionel Adey and Charlie Starr have dated this letter to 1929 or 1930. See also King 2001, 294.", "This poem is published in <i>the Collected Poems of C. S. Lewis: A Critical Edition</i>, ed. Don W. King (2015), 222."]
     },
     {
         id: "42y47p",
@@ -1554,7 +1554,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[On what the Broad Church suffers from (as depicted in <i>The Pilgrim’s Regress</i>):]<br><br>confusion between mere natural goodness and Grace which is non-Christian [which is] what I most hate and fear in the world.",
         type: "Letter",
-        notes: ["Only found in the 2002 Fully Revised & Expanded Edition."]
+        notes: ["Only found in the 2002 Fully Revised & Expanded Edition.", "stating BodLib, MS. Eng. c. 6825, fols 81-82 for this letter to Chavasse and the next."]
     },
     {
         id: "6e2bp6",
@@ -1686,7 +1686,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Good. Dinner-bem-breakfast it is. Fri–Sat. 15–16 Nov, and most welcome you will be. J.",
         type: "Letter",
-        notes: null
+        notes: ["<i>Sic</i> as quoted in Green & Hooper 2002; “bem” might be a typo for “bed”."]
     },
     {
         id: "3gvnmq",
@@ -1746,7 +1746,7 @@ export const letters = [
         monthAndDay: "29 June",
         textProvided: "[In response to praise for <i>The Pilgrim’s Regress</i>:]<br><br>I am particularly pleased at your understanding of the wood and island stuff as that is the part which most readers hardly notice. If you liked my glorified tract it is almost impossible that you do not already know and like my masters.",
         type: "Letter",
-        notes: ["First in a lot of four autograph letters to Elizabeth Holmes, author of <i>Henry Vaughan and the Hermetic Philosophy;</i> two of the others are printed in <i>CL</i> 3, 1531-34, and the fourth was written in December 1939, “congratulating her on a later poem.”"]
+        notes: ["First in a lot of four autograph letters to Elizabeth Holmes, author of <i>Henry Vaughan and the Hermetic Philosophy;</i> two of the others are printed in <i>CL</i> 3, 1531-34, and the fourth was written in December 1939, “congratulating her on a later poem.”", "www.bonhams.com/auctions/11262/lot/496, first in a lot of four letters; of the others, two are in CL3, 1531-34; the fourth was written in December 1939, “congratulating her on a later poem”."]
     },
     {
         id: "tkebs5",
@@ -1842,7 +1842,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[On receiving a letter written during “the agonies of her conversion”:]<br><br> You have told me rather too much.",
         type: "Letter",
-        notes: null
+        notes: ["Sarah Tisdall-Neylan’s contribution to this volume contains a total of seven mentions of letters from Lewis, either to herself or to her mother Mary Neylan-Shelley, which are not included in CL: 217n6 (c. 1939), 218n10 (“correspondence”, 1940), 219n13 (1944, to Daniel Neylan, Mary’s husband), 220n15 (“lovely letters” so Sarah, c. 1945), 221n16 (“a lot”, 1949-56), 222n18 (c. 1953) and 224nl20 (1940). The last two mentions are the only ones with a brief quotation, and both of these are included in the present compilation. Four further letters to Mary Neylan and two to her daughter Sarah from the pre-1950 period were published in the Supplement of CL3, including one (4 January 1941) which had previously appeared in the 1966 and 1988 collections (first as addressed “to a lady”, then “to a former pupil”).", "Tisdall (224) suggests that Lewis wrote this in response to Neylan confiding that her desire for God in 1939-40 was perhaps a desire for “Mr Lewis”. Cf. also Lewis’s 1941 letter to her in CL2, 481, followed by a letter in which he advises her to get in touch with a regular confessor."]
     },
     {
         id: "tb8qry",
@@ -1938,7 +1938,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "I hope you will both come over and lunch. Barfield seems able to walk with you. You, happy man, are the common theme of walking whereon he and I are but alternative variations. “The one remains!!” My conversation with B. revealed the many slanders you have uttered against me. I am always being told that you say I say so-and-so, which I never said at all: and that you say you didn’t say what I (truly) say that you said. This was a great scandal, in the etymological sense of a stumbling block or offendicle. I am a chewed string, a wrung floor cloth, an extenuated kipper, at present—cold, cough, wakeful nights, bad dreams, inferiority complex, bad reviews, unable to write…",
         type: "Letter",
-        notes: null
+        notes: ["Laurence Harwood’s book vague suggests that this fragment dates from the time after his father’s Steinerite school (Michael Hall) “moved to Kidbrooke Park”. The move occurred in 1945. However, a 2015 list of uncollected letters compiled by Stephen Thorson mentions 10 December 1926 for this letter, which seems at least as likely as 1945 or later."]
     },
     {
         id: "s64dzh",
@@ -1986,7 +1986,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "postmark March 1924<br><br>My dear Harwood,<br><br>I can see myself economising by a ride to London! One sets off proud in the consciousness of prudent poverty: and after five miles comes a glass of beer. Then comes the little roadside town with its white hotel and we have been so frugal up to now that at least we owe ourselves a good lunch—etc. I hope for better days; in the meantime you must come to us. The whole family moves to Clevedon on 3rd or 4th April. This sounds at first inconsistent with my refusal to come to London: but we have been lent a flat and all our healths need a change and this was partly in my mind when I refused you. If you can come down either before the 4th or after our return we shall be delighted—so see what you can do. Barfield and his wife were in Oxford yesterday and I had lunch and tea with them. He told me of your poem about Hodge—bring it with you when you come—it sounds a tit bit.<br><br>Πάντων μὲν αἰολούρων ἥδιστος πόλυ<br>Ὁδγης ἐμῇ γε καρδίᾳ πέφυκε πως!<br><br>[Of all cats by far the nicest is Hodge,<br>to my heart at any rate.]<br><br>He had nothing of his own to show me, but we had a hilarious meeting.<br><br>An old fellow collegian of mine—Pasley—was here not long since and was expecting to meet you and Beckett. He is thinking of going in for an All Souls fellowship and—will you believe it—I have actually begun to think seriously of the same project myself. I don’t mean, of course, that Pasley’s design was the cause either formal or efficient of mine. I wonder would you mind getting some information from Beckett for me about it? I know that he is sworn under horrible penalties to keep some of the more ghastly secrets of the hidden circle into which he is initiated, but as I don’t know the form […] I ask at random. I suppose he is not allowed to tell what the thing is worth: but if he is, I should like to know—at any rate roughly. What papers are set? When are the exams held?—and any pertinent things he can tell me. He told me all this once before, I think, but I was not then very keen about it. By the way, am I technically eligible? I matriculated in 1917 and came back from war service in 1919.<br><br> I have a good deal to tell you but I hope to do so face to face—specially as a silly woman called in the middle of this letter and you know how that unsettles ones grip on the pen. Everyone sends their loves. We are perfectly well. (“Mr. Levett still keeps his place at my table”!) I have rewritten Dymer III and VI. I hope that the Secretary’s Daughter of India will soon be able to give us some provinces to spoil, east of Suez…<br><br>Yrs,<br>C.S.L.",
         type: "Letter",
-        notes: null
+        notes: ["Precise date (24 March) supplied by Joel Heck in an email of 22 November 2017.", "“Of all cats by far the nicest is Hodge, to my heart at any rate.” “Hodge” was Dr. Johnson’s cat. The name “Mr. Levett” at the end of the letter is likely borrowed from a human member of Johnson’s household, Robert Levett."]
     },
     {
         id: "xyyh45",
@@ -1998,7 +1998,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns <br>August 3, 1940<br><br>Many thanks for the <i>Way of a Child</i>. It arrived while my brother was on leave and by the time I had finished it I had quoted to him so many of the plusses that he actually read it himself—a very extreme measure for him, considering the subject—and greatly enjoyed it. I liked it very much myself. In style (except for “makes a unique contribution” on p. 55!!!) it seems to me a model of exposition—so easy and even that there is nothing to distract one’s attention from the content, and yet one discovers at the end that it has been full of life and humour. As for the content, I suppose the “highest tribute” (to prolong the style of your one lapse) I can pay is to say that it gave me disquieting light on my own childhood—one of extreme intellectual precocity—and of its results in the present and so increased self-knowledge. Also, everything of what you say about children which came within my own observation seemed to be perfectly true. “You need two sets of tools” is specially happily put.<br><br>I expect you have the same experience in writing that I do, now that we both have a body of doctrine we believe to be true. In the old days, when one was trying to be clever and invent an attitude, writing was the devil. Now it’s more like doing dictation: you’ve just got to get it down and the course is straight. Rather like what you said about our canal walk “No silly mountains or scenery, all pure pleasure.”<br><br>Our evacuees have grown up and left school so we are now an empty house. Maureen is going to be married to a man called Blake, very ugly but a Christian and a good musician. Warnie is stationed at Cardiff and has been twice up to us on leave and I have been down to him for a weekend. I am an L.D.V. (D.V.) (This is as good a pun as ever I made). Mrs. Moore is pretty well. I am reading a) Juvenal, whom I somehow escaped at school. He has real tragic power: e.g. of a tyrant’s friends: <i>Omnibus in facie magnae miseraeque sedebat pallor amicitiae!</i> b) Lady Julian of Norwich “Revelations of Divine Love.” She was a corker. She seems to have done for the reconciliation of Kant and Christianity what Aquinas did for Aristotle and Christianity, with the trifling difference that she did it some centuries before K. was born. How do you all go on? I hope you have had as little direct experience of the war as we. Let me have a line and give my love to Daphne.<br><br>Yours,<br><br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["“For all of them, on the face sat the pallor of that privileged and miserable friendship.” From Juvenal’s fourth Satire."]
     },
     {
         id: "jn4mxj",
@@ -2010,7 +2010,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "My dear Cecil—<br><br>Your letter, which arrived when I did not feel equal to answering it has now suffered the fate of anything whatever wh. I venture to leave on my table for more than 24 hours, and disappeared. <i>Did</i> you say anything in it about the young lady who wants lodging—the one about whom you wrote to Mrs. Moore yesterday? I can’t remember a word on <i>that</i> subject. At any rate that’s alright. A Mrs. Dodwell (Marcia is her Christian name, tho’ it seems incredible) of Southernmay, Dunston Rd. Old Headington writes to say that she has found the girl a room. The rest of your letter, she bears and all, I do remember—if it was the rest and not the whole. (For I was feeling as Johnson did about Burke “if I were to see Harwood now it would kill me”.) As usual I can only thank you and wish I <i>could</i> come. Never fulfil the threat you once made of ceasing to ask me because I have so often refused. I live in the expectation of being some day a freer man and better friend: but not now. You know what driving an old car is like—the <i>normal</i> running becomes more and more abnormal and there is always a semi-crisis. My family life is like that: no-one’s fault—just old age and the change in society wh. is depriving our own class of its “choreigia.” In other words, by the time my arm is out of a sling and I am able to face the journey (I couldn’t at present) it will be high time for me to make myself useful at home: my prolonged status of “passenger” has already thrown heavy burdens on others. Thank Daphne a thousand times. Hospitality has in these days risen from the rank of courtesy to that of heroic virtue and I never knew anyone who had it in a higher degree. As to why my arm is in a sling—apparently when you remove a foreign body wh. has been so long naturalised, you sometimes get a “flare-up” of all the latent poison. I go to Acland every day and have prongs stuck into it and the matter squeezed out of it. Don’t pity me too much. The process looks revolting but, oddly enough, hurts no more than a lover’s pinch. Nor is there apparently any danger to the arm. As for the stone which was removed from under my tongue, you will be pleased to hear that it must have impeded my speech all these years. So there’s a good time coming. No more will you complain of that taciturnity wh. your kindness so often led you to attribute to modesty. No more will you whisper to Barfield after my rare remarks “If only he’d talk more.” (This reminds me of one of only two good things I found in M. Ward’s <i>Life of Chesterton,</i> viz: on being told “Oh Master Gilbert you’ve got a little baby brother,” G.K. replied “Now I shall always have an audience.” The other good reply was to an American who asked him “Say, Mr. Chesterton, what makes women talk so much?” He answered, “God, Madam.” But a dull book on the whole.)<br><br>I also read <i>Martin Chuzzlewit</i> and the second half of the <i>Aeneid</i>. M.C. is almost my favourite Dickens because in it the melodramatic parts (remember Jonas’s drive to Salisbury with the man he means to murder) are almost as good as the comic ones. <i>Aeneid</i> VII-XII is pure gold: specially VIII. Can you read all this? My writing is becoming no better than yours: partly because I have rheumatism in my right arm—that’s the other arm. I’m writing to Mrs. Dodwell as soon as I’ve finished this. What do you think of Kipling? I have to talk about him in the near future. Am I right in thinking that the essential thing about him is neither patriotism nor imperialism but professionalism—i.e. he’s the first man who has expressed the snug freemasonry between people who share the same work and the same hardship and grievances—the delight of talking shop when “we” are together and enjoy our unity against outsiders and also against the “cubs” and “pups”, the “new bugs” in our own trade who aren’t yet in the know. Up till Kipling fiction had been all about people’s private lives: he first notices this immense vocational bond wh. is in some cases stronger than nationality, religion or family. The strength of his work comes from the fact that the thing he is talking about does really keep the “system of things” running every 24 hours and is responsible for countless heroisms. The sinister side of his work is that he doesn’t seem to know (or perhaps care) that it is also the <i>modus operandi</i>—nay, the very incarnation, of nearly all strong corruption and cruelty. I shd. very much like (as Pecksniff says) to see your ideas on this. I read your sonnet and “Laura” to my literary friends recently. The sonnet, tho’ not misliked, was completely overshadowed by “Laura” wh. everyone admired. Barfield is writing good things at present. I must stop now and write to Marcia D. My love, thanks and regrets to all.<br><br>Yours truly,<br><br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["[Note in Harwood 2007:] Greek. One of the encyclic liturgies performed in ancient Athens, arranged and paid for by a kind of patron of a tribe or family.", "A character in <i>Martin Chuzzlewit</i> by Charles Dickens."]
     },
     {
         id: "68y97u",
@@ -2022,7 +2022,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "March 1931<br><br>My dear Harwood,<br><br>I am instructed to inform you that at a meeting of the walk committee held yesterday in the rooms of the Union Society Oxford, the following resolutions were passed:<br><br>1. That Mr. A.C. Harwood be created Lord of the Walks, with all feudalities appertaining thereto: i.e. <i>sac</i> and <i>soc, corvée, jus primae noctis</i> vel romanice, <i>droit de seigneur,* jus impune guitandi,</i> the high justice, the middle and the low.<br><br>2. That a petition be presented to the said Lord of the Walks on behalf of us his vassals, requesting permission to commute the said feudalities for rent or money payment: the said vassals to be declared, in return, free and delivered from all such services as the said feudalities imply. It is estimated that the said rent would amount to a sum between £5 and £6; the denomination of the said sum, notwithstanding, to rest in the last resort with the said Lord.<br><br>3. That the following resolution in rescript of the Sub-Committee for ethical problems be forwarded to the said Lord: “That it is the moral duty of the Lord of the Walks to grant the petition of his vassals for the commutation of his feudalities.”<br><br>4. That the Walk shall begin on the morning of Friday April 17th from Hay: and shall return to Hay through Builth, Rhayader, and New Radnor.<br><br>5. That the said Lord be humbly requested to notify his pleasure in this matter to the committee at his earliest convenience.<br><br><i>In nomine sanctae et individui trinitatis.</i><br><br>Of <i>course</i> you’ll come. Hoity toity. What has that Captain Field been about not to leave a period open.<br><br>Yrs.<br>C.S. Lewis.<br><br>* N.B. The said Lord, however, shall have no right to command the marriage of any of his vassals during the Walk.",
         type: "Letter",
-        notes: ["A single phrase from this letter (“Lord of the Walks”) was quoted by Walter Hooper in <i>C.S. Lewis: A Companion & Guide</i> (London: HarperCollins, 1996), 795."]
+        notes: ["A single phrase from this letter (“Lord of the Walks”) was quoted by Walter Hooper in <i>C.S. Lewis: A Companion & Guide</i> (London: HarperCollins, 1996), 795.", "Hooper 1996, 795, seems to be dating this letter to 24 April 1931. This can’t be correct, since Lewis is proposing 17 April as the date on which their walk is to begin."]
     },
     {
         id: "5fj9v4",
@@ -2046,7 +2046,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns<br><br>My dear Cecil,<br><br>Oh, very good. The poem I mean. I don’t know that a certain winter and Christmas sensation of hard white shell and hot crimson kernel has ever been better expressed (at least until I wrote this very sentence!). I like the “dawn sense” and the “knack to know the tide is past the slack” very much—and the following paragraph about the shepherds. Unless there’s some point I haven’t seen “common senses” (wh. I take it means merely the senses of ὁ τυχων, or αἱ τυχονσαι α θησεις ἰ) worries one by the suggestion of two inclement meanings; a) Commonsense b) “The Common Sense” of old psychology. By the way do you gain anything by the short lines at the end of para. 3?<br><br>Thank Laurence for his picture: I recognised the subject at once. (This is a naif eulogy: but sound as far as it goes, specially <i>in hac tenera aetate.</i>) I shall be on tour, converting the R.A.F., all next week, so I’m afraid there’s no chance of meeting. But at the end of next term (about March 13th) could we have another re-union at Magdalen? If we’re still alive and (in some ways more important) still civilians. I have to spend so much time away from home on work now that I can hardly ever be absent on pleasure as well. But I also am “hungry to see and hear you again.” If this won’t do mention any date you like (in term time—it’s impossible to have guests at the Kilns now) and <i>come.</i> I’ll have a book to send you soon. My duty to Daphne—and oh! talking of lay sermons I’ve got to address The Senior Wives Association (did you conceive there could be such a thing?) next term. Not <i>De Claris Mulieribus</i> but <i>ad claras mulieres.</i> It’s like penetrating the mysteries of the Bona Dea. Read John Galt if you want some good novels. Blessings on you, <br><br>Yours<br>Jack Lewis",
         type: "Letter",
-        notes: ["“On Famous Women”, a collection of biographies by Giovanni Boccaccio.", "The letter is written on one side of a large sheet of lined paper. The verso side is neither reproduced in Harwood 2007 nor shown by Bonhams, where the letter was for sale in 2005."]
+        notes: ["“On Famous Women”, a collection of biographies by Giovanni Boccaccio.", "The letter is written on one side of a large sheet of lined paper. The verso side is neither reproduced in Harwood 2007 nor shown by Bonhams, where the letter was for sale in 2005.", "Date based on Johnson 2014, 90."]
     },
     {
         id: "ys9hna",
@@ -2082,7 +2082,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns, Headington Quarry, Oxford<br>10 Sept 62<br><br>Dear Laurence,<br><br> (Yes, I’d much rather be called Jack. And also, like you, I’ve never discovered the plural of <i>syllabus</i>. Like <i>rhinoceros</i> and <i>genius,</i> it has “a thing about” its plural).<br><br>Your letter was not long-winded but heroic—for I know what dull work it is writing a long, clear account of what one already knows. Our present objective for Douglas is merely G.C.E. as a preliminary for Christmas.<br><br>A thousand thanks. <br><br>Yours,<br>Jack",
         type: "Letter",
-        notes: null
+        notes: ["General Certificate of Education."]
     },
     {
         id: "d2w2n3",
@@ -2094,7 +2094,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "I think I can say that in sheer pleasure content <i>Worlds Apart</i> and the <i>Iliad</i> have been the high lights of this summer.  As before, the difficulty in digesting <i>W.A.</i> comes from this irresistible tendency to wolf it down too quickly.",
         type: "Letter",
-        notes: null
+        notes: ["With pencilled note at the bottom of the page: “D. Owen Barfield, 27.vi.91”"]
     },
     {
         id: "mvhruh",
@@ -2118,7 +2118,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns, Headington Quarry, Oxford<br>5 November 1961<br><br>Dear McIntosh<br>(Need we “Professor” each other?)<br><br>Thank you very much for the kind things you say about my little experiment and also for the two papers. The Linguistics one elicited my warm applause almost everywhere. I think that Oxford in the ’40’s was moving towards a proper synthesis of literary and linguistic study, but I gather Freddie Bateson and that gang are wrecking it all again. The poor lambs fancy they can evade semantics by doing more XIXth century literature!—as if it didn’t already need philology as much as any other age. That is why I was so glad you chose Jane Austen as an example. How many of these “sensitive”, ignorant readers know what her characters mean by <i>I daresay</i> or what people in Trollope meant by <i>bother</i>? At Cambridge (I’m on sick-leave at present) it is even worse. And I’m afraid ‘Linguistics’ as sponsored by Hugh Sykes Davies etc, tho’ a v. desirable study <i>per se</i>, will only distract attention from <i>our</i> problem,<br><br>yours<br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["McIntosh (1914-2005) was Forbes Professor of English Language and General Linguistics at Edinburgh, 1948-1979.", "Presumably McIntosh’s 1959 paper “Linguistics and English studies”, published in 1966."]
     },
     {
         id: "ws2mpz",
@@ -2130,7 +2130,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Magdalene College, Cambridge<br>2/2/55<br><br>Dear Correspondent<br><br>Now who are you? The signature looks like TITBIT D’ALENÇON but that seems improbable. About Narnia—yes it’s a pity about the Umbrian town, wh. I had quite forgotten when I invented my country. The -IA is merely terminal as in Italia or Armenia. As for Narn, I always thought Lat. inane one of the loveliest words (purely on phonetic grounds, nothing to do with vacuity) and you couldn’t get English people to pronounce it as I wanted unless you put in an R. The Nornir are old friends of mine…",
         type: "Letter",
-        notes: null
+        notes: ["In Norse mythology. <i>Nornir</i> or Norns are goddesses roughly equivalent to the “fates” in several other mythologies, mostly conceived as three sisters shaping individual human destiny."]
     },
     {
         id: "vzyhfb",
@@ -2154,7 +2154,7 @@ export const letters = [
         monthAndDay: "March/April",
         textProvided: "REF. 230/47.	<br>Magdalen College, Oxford.<br>16th April 1947.<br><br>Dear Professor Bush,<br><br>What I mean by refusing to call Hooker a Dynamist is that he says “They do err who hold that of the Will of God to do thus or thus there is no reason save His will.” I’m glad you liked the review. Congratulations on writing the best O.H.E.L. volume yet—if this is not to damn with faint praise, for E.K.C. I thought wretched. I never dreamed of your having read my stories.<br><br>With all good wishes. Are you coming to this island? Be sure and beat up my quarters if you do.<br><br>yours sincerely,<br><br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["E. K. Chambers, <i>English Literature at the Close of the Middle Ages</i> (1945), volume 2 in the Oxford History of English Literature. Bush wrote volume 5, <i>English Literature in the Earlier Seventeenth Century, 1600-1660</i> (1945)."]
     },
     {
         id: "629svr",
@@ -2202,7 +2202,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[Belgion was now a prisoner of war in German custody:]<br><br>All you have done and gone through at an age when you might feel yourself excused has made a deep impression—in fact you are become rather a hero […] As for news—I suppose you mean literary news which is the only kind available—I don’t know that I have much to tell. There seem to be a very few good young poets: nothing to compare to be a name to conjure with […] The outstanding Xtian book of the moment is <i>Midnight Hour</i> by ‘Nicodemus’ but I haven’t read it—you know I never have read the book of the moment. Novel-reading and writing appears to be in a v. bad state: music v. flourishing, […] Crocuses and snowdrops are showing in Addison’s Walk, glad you like <i>Screwtape.</i><br><br>Blessings,<br>yrs.<br>CS Lewis",
         type: "Letter",
-        notes: null
+        notes: ["Cf. 390412 and two subsequent letters, above."]
     },
     {
         id: "8dmksb",
@@ -2226,7 +2226,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The MS. is perfectly ready, with the exception of the index, and can be sent by return of post if you will let me know the precise address you want it sent to.",
         type: "Letter",
-        notes: null
+        notes: ["Kenneth Sisam (1887-1971), a medievalist, worked at Oxford University Press; see CL2, 167.", "A short fragment from this letter was published in Louis 2013, 406."]
     },
     {
         id: "k2d98h",
@@ -2334,7 +2334,7 @@ export const letters = [
         monthAndDay: "24 June",
         textProvided: "Magdalene College, Cambridge, 17 May 63<br><br>Dear Adele Stoessel<br><br>The autograph comes below the letter.<br><br>I am 64—a year older than this century—and bald—and fat—with a Boxer dog and a Siamese cat—and I talk too much and I speak too loud—and I don’t like oysters or gin or a crowd—and the smell of the sea is my favourite smell. That’s about all I can think of to tell.<br><br>Yours,<br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["Then Miss A. R. Stoessel of Port Washington, NY. As Cooper points out, the letter is a little poem if read from the words “I am 64” on and skipping “a year older than this century”. The rhyme words are <i>cat</i>, <i>fat</i>, <i>loud</i>, <i>crowd</i>, <i>smell</i> and <i>tell</i>."]
     },
     {
         id: "895tw7",
@@ -2358,7 +2358,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Nov 11th 1946<br><br>Dear Collins—I am really sorry to be a brake or drag on you in this matter: sorry that the mere fact of my not helping makes me a hindrance. There is no disguising from you the truth—that, for good or ill, the whole world of collective action is quite foreign to me: I am, in the Greek sense, the most <i>idiotic</i> man in England. That, much more than proper defects in your draft, may be the reason why I still pullulate with negative criticisms. I really think  you will get on much better without me. But here goes;—<br><br>1. Yes. In some sense. I should be happier if the sentence ended with <i>providence.</i> The other words might imply a sort of Carlylean historicism wh. I doubt—the belief that God’s act can be recognised in that limited part of human experience wh. gets into “history”<br><br>2. “operate”, Yes—in contention with the real “King of <i>this</i> world” “surely” might imply that the justice and love inevitably win even here.<br><br>3. If “determinant” = efficient cause, I doubt this. I shd. feel happier in saying that “in all collective behaviour self interest is the chief determinant”<br><br>4. Danger of not <i>perfectly</i> sincere humility. There are surely a great many elements in the “total situation” for which some people present bear <i>no</i> individual responsibility?<br><br>5. I didn’t even know what organisations you refer to. And I suspect that many people (of whom I am one) wd. simply reduce this utility by attempting to be working members of any of them.<br><br>6. Shouldn’t you add “and to meet with implacable resistance, regardless of self interest, any attempt to curtail human freedom, to prevent private charity, or to lend a pseudo-Xtian colouring to secular undertakings”.<br><br>7. Any serious attempt to do this wd. be out of the question for me. I hope I am not inventing difficulties as an excuse for keeping out of something I ought to be in. (Quite literally) God knows! I <i>seem</i> to myself<br><br>a. Really to see these difficulties<br>b. To want (and, for me, <i>rightly</i> to want) not to commit myself to something in wh. I am sure it is not <i>my</i> vocation to participate.<br><br>I am very sorry, <br>Yours<br>C.S. Lewis",
         type: "Letter",
-        notes: ["Archival reference: C.S. Lewis, MS 11 November 1946 letter to John Collins, John Collins Papers, MS 3289, Lambeth Palace Library, London, 31.", "Lewis also makes a correction to a typo in the draft of the resolution he was sent, reproduced on 47."]
+        notes: ["Archival reference: C.S. Lewis, MS 11 November 1946 letter to John Collins, John Collins Papers, MS 3289, Lambeth Palace Library, London, 31.", "Lewis also makes a correction to a typo in the draft of the resolution he was sent, reproduced on 47.", "The numbers 1–7 refer to those Lewis wrote in Collins’s draft text for a resolution entitled “A Call to Christian Action”. This text is printed in <i>Sehnsucht</i> along with Lewis’s letter."]
     },
     {
         id: "mxb7w7",
@@ -2382,7 +2382,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns, Headington Quarry, <br>Oxford 28 June 1961<br><br>Dear Mr. Park<br><br>The MS of C.W.’s <i>FofA</i> [<i>Figure of Arthur</i>] is not in my possession. I <i>think</i> he would have said that the old authors represent the grail as a vessel connected with the Last Supper and therefore with the N.T., and that in a <i>story</i> (as distinct from history) an object “is” what it is said to be. Its <i>resemblance</i> to anything in the Celtic stories, he probably thought, had been grossly exaggerated. I am no Celticist myself and have no qualifications for contributing to the debate. But C.W. and I were both opposed to any approach which doesn’t give far more weight to the inventions of individual men of genius than to “motifs” represented as passing by some mysterious power of their own from one author to another—as if they were <i>things,</i> whereas they are really products of analysis.<br><br>Yours sincerely,<br><br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["Charles Williams, <i>The Figure of Arthur</i>."]
     },
     {
         id: "yrukv2",
@@ -2442,7 +2442,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Ans’d 6/5/39<br>Magdalen College, Oxford.<br>May 2nd 1939<br><br>Dear Belgion<br><br>It seems we are agreed. I fully admit that there is “in the notion of C.L. as expounded by the Troubadours an element irreconcilable with the description of C.L. by a Christian as a ‘noble and ennobling passion’.” But when did I describe C.L. as a noble and ennobling passion? What I said (p. 3) was that ‘it seems or seemed to us till lately natural that love shd. be regarded as a noble and ennobling passion’ and thought this prevalent view resulted from the change begun by the Troubadours. We are confusing 2 different propositions.<br><br>A.	I, C.S. Lewis, think C.L. a noble passion.<br>B. Courtly Love inaugurated a tradition which still survives in the prevalent view that Love is a noble passion.<br><br>I asserted B, never A. Surely the difference is obvious<br><br>A. C.L. = noble passion<br>B. View that L is a noble passion = a result of C.L.<br><br>I admit I seem to have missed the <i>tone</i> of your review and taken <i>au pied de la lettre</i> what was meant as light raillery.<br><br>My reference to Lewis Carroll etc was a way (perhaps rather unkind) of pointing out the difference between the statement you attributed to me (that the <i>themes</i> of modern <i>imaginative literature</i> were derived from the Troubadours) and my real claim (that the <i>tone</i> of modern <i>imaginative lit. about love</i> were [sic] derived from the Troubadours) Once again its the difference between<br><br>TH (m. I. L) = d. from TR <br>T (m. I. L about Love) = d. from TR. <br><br>Sorry to be so troublesome, <br><br>Yours<br><br>C.S. Lewis",
         type: "Letter",
-        notes: ["Archival reference for letter three: BLGN MS, Churchill College, Cambridge. 2 May 1939, C.S. Lewis letter to M. Belgion, Belgion Papers, vol. 7, 47."]
+        notes: ["Archival reference for letter three: BLGN MS, Churchill College, Cambridge. 2 May 1939, C.S. Lewis letter to M. Belgion, Belgion Papers, vol. 7, 47.", "Themes of modern imaginative literature are derived from the troubadours.", "Tone of modern imaginative literature about love are derived from the troubadours."]
     },
     {
         id: "5fdx2u",
@@ -2466,7 +2466,7 @@ export const letters = [
         monthAndDay: "12 September",
         textProvided: "Magdalen, College, <br>Oxford May 22d. 1952<br><br>My dear Grittletonians—Thanks for your nice and interesting letters. Like you, I am sorry that Peter and Susan are not coming back to Narnia, but I think, being the two eldest, they are now getting to the age at which people stop having that sort of adventure for a time—they may start having it again later, but not for some years. The new book is called <i>The Voyage of the Dawn Treader</i>. Lucy and Edmund find Caspian (now King of course) on board ship, sailing to the Eastern end of the Narnian world. There will be lots about Reepicheep. And there will be a Sea Serpent, and a Dragon, and lots of strange islands. I do hope you will all like it. I intend to have seven of these stories altogether—that is, four more after the next one. They will be called The Chronicles of Narnia. The <s>fifth</s> sixth book goes right back to the beginning and explains how there came to be that magic Wardrobe in the Professor’s house—for of course you will have guessed that the old Professor must have known something about things like that himself, or else he would never have believed what the children told him. I don’t know yet what will happen in the seventh. What do you think would be a good thing to end the whole series with? Of course Aslan will come into them all.<br><br>I wonder what other books you all like. I like George MacDonald’s two <i>Curdy</i> books, and Tolkien’s <i>The Hobbit,</i> and <i>The Wind in the Willows</i>. Do you write stories yourselves? I did at your age: it is the greatest fun.<br><br>Love and all good wishes to all, <br>yours ever<br>C.S. Lewis<br><br>P.S. E. Nesbitt’s books are splendid, I think: especially <i>The Phoenix and the Wishing Carpet</i> and <i>The Amulet</i>.",
         type: "Letter",
-        notes: null
+        notes: ["www.manhattanrarebooks.com/pages/books/2231/c-s-lewis-clive-staples/autograph-letter-signed"]
     },
     {
         id: "5zmu4j",
@@ -2550,7 +2550,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[Proposing the title “The House of Busirane” instead of “The Allegorical Love Poem”:]<br><br>…if you think the original (and truthful) one too forbidding.",
         type: "Letter",
-        notes: null
+        notes: ["Mulgan was an editor at Oxford University Press. This letter is partly quoted in Louis 2013.", "Lewis is referring to a slip of paper (also in OP684/4818) on which he wrote: 1. <i>Britomart</i> or The Allegorical Love Poem. 2. <i>The Baptism of the Gods</i>: a study of the Erotic Allegory of the Middle Ages 3. <i>Cupid Catechumenus</i>: an essay in the history of the medieval allegory of Love. 4. <i>The Age of Busirane</i> or the Allegorical Love Poem. The leaf referred to has the following text in Lewis’s handwriting: “<i>THE HOUSE OF BUSIRANE: an essay on the erotic allegory of the Middle Ages</i>”, followed by “C. S. Lewis / etc” and a general epigraph: “That wondrous sight faire Britomart amazd, / Ne seeing could her wonder satisfie, / But even more and more upon it gazd, / The whiles the passing brightnes her frail sences dazd. / <i>The Faerie Queene</i> III xi. 49.”", "Scribbled below this letter, probably by Mulgan, is the word “Impossible”, followed by some illegibles."]
     },
     {
         id: "3hzffs",
@@ -2562,7 +2562,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[On a proposal for “The Allegory of Love” as the title of his book, rather than either “The Allegorical Love Poem” or “The House of Busirane”:]<br><br>I am perfectly ready for <i>The Allegory of Love</i> as a title. I am sure you understand more about this kind of thing than I: you certainly couldn’t understand less.",
         type: "Letter",
-        notes: null
+        notes: ["Lewis actually resented the change of title, at least in retrospect, as appears from a 1959 letter to Jocelyn Gibb (CL3, 1115), and 540607, below."]
     },
     {
         id: "zrnxe8",
@@ -2742,7 +2742,7 @@ export const letters = [
         monthAndDay: "Fall/Winter",
         textProvided: "[Sending her <i>The Screwtape Letters</i> in manuscript:]<br><br>Oct 20th, 1941<br><br>Dear Mrs. Neylan,<br><br>I’m just sending the proofs of the enclosed back to the publisher and wondered if you wd. care to amuse yourself with the MS. You might keep it till the book appears, in case of accidents: after that it can be made into spills. I’ve just read two books in the Signpost series by Mascall—<i>Man. His Origins and Destiny</i> and <i>The God-Man</i> (Dacre Press 1/6) both of which I thought excellent. I hope Dan and Sarah and yourself are all well. I got your address from Fr. Adams this morning.<br><br>Yours sincerely<br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["Lewis had sent the manuscript of <i>The Screwtape Letters</i> to Sister Penelope on 9 October. Unless she refused and returned it, it is hard to guess which manuscript Lewis was here sending to Mary Neylan. It might be his essay “Psycho-analysis and Literary Criticism”, published in a scholarly yearbook in 1942; its subject was certainly one that Neylan would be interested in."]
     },
     {
         id: "wzjvhe",
@@ -2910,7 +2910,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Dear Niblett—will this do?<br><br>C.S.L.<br><br>In these lectures Mr. Lewis speaks not as a theologian but as a don. Two foolish schoolbooks become the starting point for a diagnosis of what is implied in much modern educational and social theory. The notion that planners and teachers have a “creative” function is here, perhaps for the first time, subjected to serious examination, and the author discovers in methods to which hundreds of enlightened and conscientious people have lent their authority unawares, <s>an imminent</s> a serious threat to humanity.",
         type: "Letter",
-        notes: null
+        notes: ["Estimated date. Like most of Lewis’s letters to Niblett, a stamp gives the date of receipt: [Wednesday] 16 June 1943."]
     },
     {
         id: "h5e7gh",
@@ -2922,7 +2922,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Ref.52/52.<br>Magdalen College, Oxford.<br>19th. January 1952.<br><br>My dear Sarah,<br><br>Never “feel dreadful” about not writing: I’m a very bad correspondent myself, and can sympathize. One wants <i>She and Alan</i> and <i>Wisdom’s Daughter</i> to complete the picture, but I don’t think they are as good as the other two. Bad luck term beginning on your birthday!<br><br>Your affectionate Godfather,<br>C.S. Lewis",
         type: "Letter",
-        notes: ["A typescript letter with signature."]
+        notes: ["A typescript letter with signature.", "Lewis is referring to the <i>Ayesha</i> series of books by H. Rider Haggard."]
     },
     {
         id: "sgqmbj",
@@ -3066,7 +3066,7 @@ export const letters = [
         monthAndDay: "October",
         textProvided: "Magdalen etc<br>Nov. 30th. 1948<br><br>Dear Miss Monro<br><br>Your letter came more <i>à propos</i> than you could have expected for I spend most of my spare time in looking after an elderly invalid and have been forced, like you, to think about the apparent decay of the mind. The experience that seems to me to give us the key is one you have probably had if you ever slept in a school dormitory. Surely you must have addressed a schoolfellow who was asleep and nevertheless got an answer? These answers made by a sleeper are sometimes apparently rational (tho’, in that case, usually trite and mechanical), sometimes inconsequent: they might even be shocking. One is so familiar with the phenomenon of sleep that one forgets what a mystery it is: and one does not doubt that next morning God will “raise” the sleeper and full rationality will reappear. The same thing can happen in artificial anaesthesia, when the patient sometimes speaks semi-rationally or irrationally. Now I take senility to be roughly the same kind of thing. The organism is in a state verging on sleep. And what of the soul? Well, what of the soul in ordinary sleep? Where—and what—was my soul for several hours last night? This is an absolute mystery and wd. “harrow us with fear and wonder” if we weren’t used to it.<br><br>For some reason we are less puzzled by a total absence of the soul—say, in deep sleep or wholly unconscious senility—than by the partial absence of the sleep talker or the old person whose mind is merely feeble and feebler one day than another. But that might be because we conceive the relations of soul & body too crudely. It is very difficult to get rid of the idea that the soul is “inside” the body as the body is inside the clothes. But surely it is just as likely that “connection” or <i>rapport</i> is the proper term and that the connection admits of innumerable degrees from the complete incarnation of an alert adult in full health to the almost, but not quite, severed connection of an unconscious man who may die at any moment—the cord stretched out to the utmost but not yet snapped.<br><br>When I was a materialist I used the phenomena of senility as an argument against immortality. “These old men,” I said, “Are obviously falling asleep: how can you ask me to believe that they are preparing for a great voyage into a larger life? But the answer might be that they are not preparing for it because they have already <i>begun</i> it: the ship is already moving away from the quay tho’ the last moorings have not yet been cast off. The colloquial “He’s not all there” may be a more exact expression than we suppose. And having seen people wake from sleep and “come round” from faints or operations, I find no difficulty in believing that God will restore to the soul which is gradually losing touch with the earthly organism another organism in which it will function better than ever.<br><br>In infancy, too, much that we mistake for the immaturity of the soul might be due to the fact that it is not yet <i>fully</i> incarnated, has not fully settled down in the organism. Thus one wd. have <i>full</i> incarnation in adult life as the Norm, with a twilight at each end, a morning twilight as the soul gradually establishes her grip on brain & tongue and an evening twilight when she is gradually relaxing it. Both of course involve Dependence. And why not? We are really dependent all the time (blankets & clothes that others made, food that others produced, books that others wrote) and the more we know it the better. One of the functions of old age may be to kill the false belief in independence wh. some of us suffer from in middle life. For we must live on one another. As Charles Williams taught the one canoo that you can least paddle is your own. “He saved others, Himself He cannot save” is true of everyone as well as of Christ.<br><br>I don’t share the Canon’s difficulty about recognition of those who die in childhood. Here, one never meets more than a moment any cross section of a man (this letter is being written not by me-in-general but by me-at-10.40 a.m. Nov. 30, 1948). But surely you don’t think it will be like that in Heaven? Surely the <i>total</i> man, here divided up into all his moments, will in some unimaginable way co-exist: so that <i>all</i> your Fathers (his childhood, manhood, and old age, asleep and awake) will meet you. You only have a series of snapshots here.<br><br>The lion is quite ready to be attacked in its den if you think fit—by appointment almost any weekday morning.<br><br>Yours sincerely<br>C.S. Lewis",
         type: "Letter",
-        notes: ["Photographs of the manuscript have been available <a href='https://www.transpositions.co.uk/advent-c-s-lewis-and-a-letter-from-my-grandmother/' target='_blank' rel='noopener noreferrer' class='link-to-text'>online</a> since 13 December 2021.", "The manuscript itself is in the Bodleian Library, Oxford, shelfmark MS. Eng. c. 7963, fol. 26.", "The last sentence of the second paragraph is parallel to <i>That Hideous Strength</i> XII.2, the description of the Deputy Director’s drug-induced substitute for sleep: “the real man was far away, suffering, enjoying, or inflicting whatever such souls do suffer, enjoy, or inflict when the cord that binds them to the natural order is stretched out to its utmost but not yet snapped.”"]
+        notes: ["Photographs of the manuscript have been available <a href='https://www.transpositions.co.uk/advent-c-s-lewis-and-a-letter-from-my-grandmother/' target='_blank' rel='noopener noreferrer' class='link-to-text'>online</a> since 13 December 2021.", "The manuscript itself is in the Bodleian Library, Oxford, shelfmark MS. Eng. c. 7963, fol. 26.", "The last sentence of the second paragraph is parallel to <i>That Hideous Strength</i> XII.2, the description of the Deputy Director’s drug-induced substitute for sleep: “the real man was far away, suffering, enjoying, or inflicting whatever such souls do suffer, enjoy, or inflict when the cord that binds them to the natural order is stretched out to its utmost but not yet snapped.” Thanks to Justin Keena for noting the parallel.", "Shakespeare, <i>Hamlet</i> I.1, 44."]
     },
     {
         id: "hhj4zs",
@@ -3078,7 +3078,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns, Kiln Lane, Headington Quarry, Oxford, 21st November 1960<br><br>Dear Mrs Krieg,<br><br>Naturally it is very pleasant to me to hear that you all enjoy my Narnian books, and it was good of you to take the trouble to let me know. You are more fortunate than I am; my loaned books very rarely come back to me!<br><br>With all good wishes,<br>yours sincerely,<br>[no signature]<br><br>P.S. Laurence Krieg? It can’t be the Laurence Krieg whose mother wrote to me and to whom I wrote years ago? He couldn’t have grown up and founded a family in the time. But the recurrence of both names is staggering.",
         type: "Letter",
-        notes: null
+        notes: ["CL3 contains four letters to Philinda Krieg and four to her son Laurence (b. 1945), spanning the period 6 May 1955 through 22 December 1958. Laurence edited the complete correspondence in 1972 and posted it on his website in 2005 along with electronic facsimiles of Lewis’s manuscript letters, plus the present 1960 letter (the only typescript) which is not in CL."]
     },
     {
         id: "wksb35",
@@ -3090,7 +3090,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Magdalen College, Oxford<br><br>July 20th 1943<br><br>Dear Colonel Browne<br><br>It was kind of you to write again. Christopher dined with me a few weeks ago and seems well and cheery, but it was rather a big and rowdy party and there was no opportunity of serious conversation. I have been able to see very little of undergraduates lately (apart from teaching my own pupils) because my mother is now so old and infirm that I have to spend all the hours I possibly can at home. But I hear excellent reports of your son as a most useful member of the college, who somehow manages that his medical disability shd be singularly little trouble to other people. This, which I had from the Vice President this morning, is so very unlike what must be said of most young people who have anything wrong with them, that I thought you wd. like to hear it.<br><br>I somehow never go to the films (not on principle, but there seems always to be something else to do) and consequently don’t know the Noel Coward picture you mention. Some American company is going to make a film of Screwtape, by the bye! I can’t imagine what it will be like. I believe it could be done—humans silent, only the devils speaking, an appalling face materialising now & then in what looks an ordinary social scene. But I fear it will be all love-story and v. little devil by the time the producer has finished with it.<br><br>I’m not “scholard” enough to write on the origin etc of the Gospels, but I wish someone would. Have you seen Dorothy Sayers’ Man Born to be King? I think it quite excellent and the preface contains some good critical work.<br><br>Does it make you homesick or the reverse to tell you that this is a loud-roaring, chilly day with heavy green branches waving against a grey-to-white sky?<br><br>yours sincerely<br>C.S. Lewis<br><br>Excuse the address: I’ve forgotten your R.A.F. rank.",
         type: "Letter",
-        notes: null
+        notes: ["Barwick Sharpe Browne (1881-1963) was a British Army officer, the first librarian of the Institute of Archaeology (1936–38), and a fellow of the Society of Antiquaries of London. As Lewis’s final paragraph suggests, Browne was perhaps with the British army either in North Africa or in the Middle East. His eldest son Christopher died in 1947 at age 23. In 1959 Browne"]
     },
     {
         id: "dq8ted",
@@ -3102,7 +3102,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Dear Shepherd<br><br>Look again and I think you will find that the two bulky packets I sent you contain all the TS-FL as well as AL.<br><br>Pearsall must have his references to <i>Generides</i> if he wants, of course. I am staggered by the ascription of it and AL to a single author. A very versatile poet! I don’t myself believe that verbal parallels can even begin to prove it. The same method wd. prove that nearly all English critical work for the past 20 years was by one man. However, <i>vive le sport</i>.<br><br>Yours<br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["<i>Generides</i> or <i>Generydes</i> is an English verse romance dating from the end of the14th century."]
     },
     {
         id: "s3pqkf",
@@ -3162,7 +3162,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns, Headington Quarry, Oxford<br>17/3/58<br><br>Dear Shephard—It is perhaps almost an advantage that I came to your introduction knowing almost nothing about this text. This enabled me to gauge how clear you were making things—for of course all expositions seem easy if we start by knowing what is expounded. Frankly, I don’t think your pp. 2-6 are as lucid as they ought to be and can, no doubt, be made by re-writing. First of all one is started on a false trail by version. Then comes the absolute mystery at the bottom of p. 5. “Agreement between MSS” usually means agreement in readings between MSS of the same work. “Agreement in content” doesn’t clear matters up. No one expected them to agree in shape or size? Nor is the student given any hint why SK, SM etc. are being mentioned at all. Could you not use a good many more words making clear what you are going to tabulate and <i>why</i> before you go on to the tabulation? And wd. the earlier part run more easily in the order<br><br>1. This work exists in English, French and Latin.<br>2. Descriptions of the English MSS<br>3. ——————————  French MSS	if, and so far as, necessary [in the MSS this note is applied both to this and to the next numbered item by an arrow or brace]<br>4. ——————————  Latin MSS<br>5. But there is evidence that the English is the original<br>6. It will be necessary for the following reasons to mention other works<br>7. About SK, SM etc.<br>I am probably being stupid, but some of your other readers may be so too. After that, you got much easier. I enclose my notes, of very varying importance. If you revise (but you ought to let someone else vet it too) I suggest that changes shd. be all in the direction of simpler (and therefore more elegant) syntax and always the most precise or most obvious word. Often, see <i>object</i> for <i>substance</i> on p. 45 these coincide. Perhaps I should add that I have a severe cold in my head and some of my discontents may arise fm that, not fm you!<br><br>Yours<br>C.S. Lewis<br><br>P. 1 Para 1. <i>Self-inflicted pain</i>. True, but perhaps misleading. Does he not restrain rather than incite in this direction.<br><i>to us</i>, well of course. Perhaps most of your readers, however, need more to be reminded that this sort of life is still being attempted—is a perennial, not a “period,” thing.<br>Para 2 <i>new</i>. I suppose this will be gone into later?<br>P. 2. Para 1. last line. <i>various</i>. This leads one to think it was written in Latin or French and the Eng. texts are translations. Then, when in l. 4. one finds the French and Latin also called <i>versions</i> one gets puzzled. (For <i>versions</i> in l. 3 read MSS? For <i>versions</i> in l. 4, read <i>translations</i>? If that is what is meant).<br>P. 4 Para. 4. <i>texts</i>. Again, the precise sense of the word is not absolutely clear.<br>Para 5 <i>However there can</i>. I shd. prefer (a) <i>But there can</i> (b) <i>There can, however</i>,<br>Pp. 5-6. Not at all easy to follow. Oughtn’t Ste, st. etc. to have a new para. and a sentence explaining why they are being introduced? I think this whole bit shd. be re-written with the needs of a reader starting from scratch in view.<br>P. 17 <i>cannot be extended indefinitely</i>. I don’t know what this means. We have been given not an argument but a hypothesis. Do you mean “is not v. probable” or “does not cover all the facts,” or what?<br>P. 18. Para. 2. Last sentence. <i>But indeed</i>. The transition of thought implied by this is not clear to me.<br>P. 19. Para. 2. <i>far into the 13<sup>th</sup></i>. Does this mean “well within”? I understand a thing “lasting (or continuing, or penetrating) <i>far into</i> a century” but hardly “referring far into”<br>P. 21 l. 2. <i>shall</i>. Surely <i>will</i>?<br>P. 26. Para 2. <i>Curzon to become</i>. Morally??? English?<br>P. 30 ll. 4-8. Cd. we say this with fewer as’s? (probably, pirate as much as merchant”?)<br>P. 31. Para 2. Is <i>later times</i> a good antithesis to <i>month</i>?<br>P. 32. Para 2. <i>cloud of witnesses</i>. A trifle hackneyed, and anyway a recluse can be a witness only in a <i>very</i> “spiritual” sense.<br>P. 35. Para 2. <i>prescribes of</i>. A rather harsh construction. “Lays down rules for … for … and for”?<br>Last line <i>as in the case of</i>. Wouldn’t <i>like</i> be more English?<br>P. 39. Para 2. <i>scrupulously</i>. Am I pedantic in feeling that when we are writing about a theological matter we must not use this word in its popular sense? I’d feel happier with <i>strictly</i>, or <i>exactly</i>.<br>P. 43. Para 2. <i>a kind of insertion</i>. Is this v. unlike the account of Adam’s creation in <i>Genesis</i>?<br>P. 45. Para 2. <i>Puritanism</i>. If we must use the word in this sense let us at least give it inverted commas (and perhaps a footnote to say that this has v. little connection, if any, with historical Puritanism (e.g. Cartwright). We must not <i>encourage</i> misconceptions.<br>5th l. from end. <i>substance</i>. Don’t you mean <i>object</i>?<br>P. 46. Para 2. Shd. we note that Anselm is pretty close (on a far more popular level) to Boethius in this?<br>P. 55. Memo—it all occurs in Islamic mysticism too, doesn’t it? But perhaps we can let that sleeping dog lie.<br>P. 57. Para 2. l. 5. <i>Divine person</i>. As we are going on to what concerns especially the humanity of Christ, is the word <i>divine</i> here something of a Red Herring?<br>P. 58. Para 2. <i>And Bernard</i>. Wd. either <i>But Bernard</i>, or simply <i>Bernard</i> do more justice to the actual movement of your thought?<br>P. 61 l. 8. <i>correlate</i>. Is this any improvement on <i>object</i>?<br>P. 62 para 1. <i>acquired …. interchangeable</i>. I have no idea what this means.<br>P. 63 para 2. l. 10. <i>egocentric love is deepened</i>. This surely wd. naturally mean the v. opposite of what you intend, i.e. that we love ourselves simply (quantitatively) <i>more</i> & therefore love God and our neighbour less. You can’t say all you want to in so few words.<br>P. 69. para. 2. l. 9. <i>He aims beyond mere assent</i>. Wd. “he aims at something more than mere assent” be easier?<br>Last sentence. I am not quite sure what you mean. Do you mean that when people come to analyze they are puzzled by something that did not puzzle them as readers? Or that some transitions are difficult to represent in an analysis? Or that those who read analyses are puzzled?<br>P. 71. para 2. L. 2. <i>emerges from its dependence</i>. Does this mean <i>1.</i> Comes to light by reason of its dependence on or <i>2.</i> ceases to depend on?",
         type: "Letter",
-        notes: null
+        notes: ["The incoherence of this sentence is due to several transcription problems.", "Could be “monk”."]
     },
     {
         id: "kzbbe9",
@@ -3174,7 +3174,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns, Headington Quarry, Oxford<br>19 March 1960<br><br>Dear Shepherd<br><br>I’ve now read the Introduction, and the notes to FL. I like this edition v. much; the Introduction is one of the best we have had. My comments turn on smallish points, except for those on the editor’s treatment of “convention” and “topics.” Some of this might be reconsidered. At least I feel that Curtius’ tendency to consider literature a closed system which feeds solely on itself has been a misleading inference.<br><br>The notes tell us what they ought, but I think they wd. stand the pruning knife. Are you sure that our series is not overdoing the “parallel passage” business? The primary use of parallels, <i>me judice</i>, is to make clearer what is difficult in the text before us. Next comes their use as evidence that this poet was indebted to this or that predecessor. Illustrative of the general homogeneity of a whole school, I shd. put third; the Introduction makes that clear enough. But when it comes to citing parallels for “God wot” or “worth £1000,” does it not become ridiculous? When you or I are <i>using</i> the edn., aren’t the parallels the point of the notes we find least useful, and don’t they irritate us by burying in a mass of irrelevancies the things we turn to the notes to find?<br><br>I suppose I now stand by till the notes on AL arrive?<br><br>Yours<br>C.S. Lewis",
         type: "Letter",
-        notes: ["Lewis was reviewing the manuscript that was to become <i>The Floure and the Leafe</i> and <i>The Assembly of Ladies</i>, edited by Derek A. Pearsall, published in 1962 as the sixth volume in Nelson’s Medieval and Renaissance Library."]
+        notes: ["Lewis was reviewing the manuscript that was to become <i>The Floure and the Leafe</i> and <i>The Assembly of Ladies</i>, edited by Derek A. Pearsall, published in 1962 as the sixth volume in Nelson’s Medieval and Renaissance Library.", "Ernst R. Curtius (1886-1956), German medievalist and Romanist, whose <i>Europäische Literatur und lateinisches Mittelalter</i> (1948) was published in English in 1953.", "<i>The Assembly of Ladies</i>."]
     },
     {
         id: "m98jjf",
@@ -3198,7 +3198,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns, Headington Quarry, Oxford<br>22/3/58<br><br>Dear Shepherd—I must have expressed myself badly if you think I condemned your “manner of writing” as “irritating”. I objected in one place not to your manner but to your <i>ordonnance</i> as needlessly difficult. I object to “substance” (of a desire or hope—I forget which it was) because I don’t know what it means. Is it the thing hoped for or desired? if so, surely more people wd. understand “object”? Is it the “substance” of this hope or desire as distinct from its accidents? If so—<i>tantamne rem tam negligenter!</i> We’d need a lot more help. If it means neither of these, then I just don’t understand it at all. Others may. There is no need to take my decision as final.<br><br>I don’t, myself, want the introduction made shorter. If the publisher absolutely insists then your only two courses are<br><br>a. To go through saving a sentence and even a word here and there. I have found it is wonderful how many words one <i>can</i> save that way (what a critique this is on my own style!) but of course there is great danger of obscurity—as Horace taught us!<br>b. To jettison matter. I suppose some of the theology wd. have to be sacrificed.<br>c. Possibly the philological part could be made more purely tabular and done separate as smaller type.<br><br>But it wd. be much nicer to do none of these things.<br><br>yours<br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["Terentius, <i>Andria</i> I.5, 19. “Ah, tantamne rem tam negligenter agere!” − “such a weighty matter handled thus carelessly!”"]
     },
     {
         id: "6apt82",
@@ -3210,7 +3210,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns, Headington Quarry, Oxford<br>23/9/55<br><br>Dear Shephard [sic] (If we may drop the honorifics)<br><br>Thanks for yours of 17<sup>th.</sup> & enclosure. I’ve nothing to add to it except perhaps this; that references to other works shd. be workable for cheap texts as well as scholarly editions where both exist (e.g. reference to Malory shd. give Caxton’s Bk & cap. & Everyman vol. & p. as well as Vinaver). On p. 2. para. 5. perhaps for <i>In all other…chosen</i> read <i>so far as this limitation of length permits</i>, ? The text as it stands is a bit clumsy.<br><br>Yours<br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["Shepherd was one of three young scholars constituting the Editorial Board of Nelson’s Medieval and Renaissance Library. The others were Derek S. Brewer (a former pupil of Lewis) and Eric G. Stanley. For more information see Beebe & Heck 2023."]
     },
     {
         id: "jqczqv",
@@ -3222,7 +3222,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "29 March 1960<br><br>Dear Shepherd<br><br>Yes, I see the point, <i>Pearsall on the Flour</i> might some day have the same kind and degree of value as <i>Macrobius on Sispioun</i>. My protest, however, was not against notes that lead the student back into the whole culture presupposed in the poem, but to the nullification of parallels between Middle English poems, as if, whenever a character in Wodehouse had a cup of tea some future Macrobius recorded in the places where characters in J. Austen, H. James, D.H. Lawrence, W.W. Jacob, and Marie Corelli did the same. And I wasn’t afraid the reader wd. <i>resent</i> it; only that they wd. acquire a habit of not looking at the notes at all. But of course any attempt to draw the “Thus far and no farther” line must be arbitrary.<br><br>I go for a lightning trip to Greece on Sunday so I shan’t be able to deal with AL for some time.<br><br>Yours<br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["Lewis was reviewing the manuscript that was to become <i>The Floure and the Leafe and The Assembly of Ladies</i>, edited by Derek A. Pearsall, published in 1962 as the sixth volume in Nelson's Medieval and Renaissance Library.", "A garbled form of “Scipio”. The late Roman author Macrobius (<i>c</i>. 400 CE) wrote a comment on Cicero’s <i>Somnium Scipionis</i> (“The Dream of Scipio”). Lewis commented on both texts in <i>The Discarded Image</i> (1964), 23-28 and 60-69."]
     },
     {
         id: "65g2hx",
@@ -3234,7 +3234,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Magdalene College, Cambridge<br>6/10/55<br><br>Dear Shepherd (we can drop the honorifics on both sides, can’t we) I think the four texts chosen cd. be a v. good kick-off. You’ll tell me later what, roughly, you want me to say in the General Introduction.<br><br>For later use: I hope we shall be able to do <i>Squire Meldrum</i> which is such good reading that it might have a role even outside students & scholars. And is there any chance of capturing the market now catered for by the Orchard Books, with one of his devotional treatises? The Orchard new denominations are not too good.<br><br>Yours<br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["Another name for John Colville (<i>c</i>. 1540–1605), Scottish clergyman, judge, politician and writer."]
     },
     {
         id: "gaamvb",
@@ -3258,7 +3258,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[Lewis admitted that The Pilgrim’s Regress is]<br>too darned metaphysical and full of unnecessary difficulties.",
         type: "Letter",
-        notes: null
+        notes: ["Rector of St. Mary-le-Bow, London."]
     },
     {
         id: "s4wtan",
@@ -3318,7 +3318,7 @@ export const letters = [
         monthAndDay: "April",
         textProvided: "[On Wilson’s edition of Shakespeare’s <i>Two Gentlemen of Verona:</i>]<br/><br/>Magdalene College<br/>Oxford<br/>19/2/50<br/><br/>Dear Dover Wilson—I was on the point of sending off the enclosed squib to the T.L.S. when it occurred to me that you might think it malapert or even unfriendly. It is intended only to be a jocular way of putting a v. minor point against yr. argument, viz. the ease in wh. decasyllabics occur in all English prose. If you are quite sure you do not find it in the least offensive, wd. you be so kind as to lick the envelope and send it on its way? But if you have the slightest objection by all means consign it to the Waste Paper Basket—whither I’d rather send every existing line of TGV than cause a moment’s uneasiness to you who have put us all in your debt so many times. With all good wishes for the year.<br/><br/>Yours sincerely<br/>C.S. Lewis",
         type: "Letter",
-        notes: ["Comparing with the holograph, I’ve made five corrections to the transcription: (1) I read “I’d rather <b>s</b>end every existing line,” not “rend”; (2) the holograph has “in <b>all</b> English prose,” where the transcription omits “all”; (3) I add a comma after “offensive”; (4) I read “all good wishes <b>for</b> the year”, not “of the year”; and (4) the letterhead says “Magdalen,” not “Magdalene.”"]
+        notes: ["Comparing with the holograph, I’ve made five corrections to the transcription: (1) I read “I’d rather <b>s</b>end every existing line,” not “rend”; (2) the holograph has “in <b>all</b> English prose,” where the transcription omits “all”; (3) I add a comma after “offensive”; (4) I read “all good wishes <b>for</b> the year”, not “of the year”; and (4) the letterhead says “Magdalen,” not “Magdalene.”", "Dover Wilson used the remaining space for this note: “It’s a good squib as you will see. I replied to him ‘I laughed and licked and sent it on its way”."]
     },
     {
         id: "cy43g3",
@@ -3330,7 +3330,7 @@ export const letters = [
         monthAndDay: "April",
         textProvided: "Magdalen College<br/>Oxford<br/>Oct 8th [1943]<br/><br/>Dear Professor—Thank you very much indeed. I got back last night (from giving the Skemp lecture at Bristol) at 11.30 p.m. and read about half the book before turning in. I am delighted with it and, so far, in complete agreement. It come [sic] on top of a suspicion that had recently occurred to me in another context viz: that the commonest cause of bad criticism is one so simple we never suspect it—just not really knowing what happens in the book criticised! One finds it again and again. The basis of the criticism is really some previous critic & thus errors are perpetuated. I had already in a vaguer way taken your view about Falstaff and wondered how any one after the recruiting scene could believe in the idealized F. of modern criticism. But you make it much clearer: and I hadn’t grasped the full reasons for the difference between Pt. I and Pt. II. Your little inscription is over kind. Say rather that some happy fate intended that your book and Tillyard’s Elizabethan Outlook and my Preface shd. all independently & at the same time remind people of the Hierarchical principle. So if they don’t [61] know now, they’re inexcusable! What a pity Masefield wrote that little book! It is so well written that all its errors stick. With very many thanks,<br/><br/>Yours,<br/>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["Published as “Addison” in Lewis 1969, 154-168.", "John Masefield, <i>William Shakespeare</i> (1911)."]
     },
     {
         id: "4ssbsg",
