@@ -2706,7 +2706,7 @@ export const letters = [
         monthAndDay: "April",
         textProvided: "Magdalen College, Oxford<br><br>Dear Onions<br><br>The passage in Aquinas bearing out your interpretation of Milton’s <i>in mist,</i> is Sum. Theol. Pars I Quaest 52. Art 3. <i>Ad quintum</i><br><br><i>non fuit vera comestio sed figurativa spiritualis comestionis.</i><br>[“it was not a true eating, but figurative of spiritual eating.”]<br><br>I hope the crudity of my expression of first doubts was not impudent. I have learned to come to you for information with such “keen despatch of real Hunger and concoctive heate” that sometimes I forget my table manners.<br><br>We didn’t succeed in aiming Fox’s mind and knowledge at <i>our</i> target did we? Yours<br><br>C.S. Lewis",
         type: "Letter",
-        notes: null
+        notes: ["<i>Paradise Lost</i> V, 435, on the archangel Raphael with Adam and Eve. “So down they sat, / And to their viands fell; nor seemingly / The Angel, nor in mist − the common gloss / Of theologians − but with keen dispatch / Of real hunger, and concoctive heat / To transubstantiate ...”.", "The correct <i>Quaestio</i> number is 51, not 52.", "“it was not a true eating, but figurative of spiritual eating.”", "Probably Adam Fox, Fellow and Dean of Divinity at Magdalen College, Oxford 1929-1942."]
     },
     {
         id: "8tmbnh",
@@ -2718,7 +2718,7 @@ export const letters = [
         monthAndDay: "April",
         textProvided: "Magdalen College, Oxford<br><br>Yes—I’ll have a try at the Boethius book.<br><br>C.S.L.",
         type: "Letter",
-        notes: null
+        notes: ["Year of origin 1934-53 (Charlie Starr’s estimate)."]
     },
     {
         id: "j23bf7",
