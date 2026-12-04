@@ -2314,7 +2314,7 @@ export const letters = [
     },
     {
         id: "kxt8ps",
-        title: "Postscript of published letter to Alastair Fowler (24 February 1960)",
+        title: "Postscript of published letter to Alastair Fowler (24 October 1960)",
         printedIn: "Stephen Thorson, <i>Joy and Poetic Imagination: Understanding C.S. Lewis’s “Great War” with Owen Barfield and its Significance for Lewis’s Conversion and Writings</i> (Hamden, CT: Winged Lion Press)",
         issueOrVolume: null,
         pageRange: "209",
