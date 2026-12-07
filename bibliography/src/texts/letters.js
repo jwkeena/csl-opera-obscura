@@ -306,7 +306,7 @@ export const letters = [
         monthAndDay: "Summer",
         textProvided: "To the Editor of <i>English</i><br><br>Dear Madam,<br><br>I think it is time I corrected the widespread belief that my <i>Experiment in Criticism</i> is a veiled attack on Dr. Leavis. It is not. I am attacking a climate of critical opinion which I meet all over the place. What share Dr. Leavis’s work may or may not have had in producing it is a historical question that I did not raise. A critique of Dr. Leavis would require a much fuller study of his works than I have made. If I undertook that, I should expect to find as much difference between him and those who invoke his authority as we find between Plato and the Platonists. To analyse a puddle is not to analyse any one of the springs that may have contributed to it. <br><br> Yours faithfully,<br><i>Magdalene College, Cambridge</i><br>C.S. Lewis",
         type: "Letter",
-        notes: notes: ["In Walter Hooper’s fourth and final bibliography this letter is incorrectly stated to be reprinted in the Supplement of <i>CL</i> 3. See Hooper, “A Bibliography of the Writings of C.S. Lewis” in <i>Remembering C.S. Lewis: Recollections of Those Who Knew Him,</i> 3<sup>rd</sup> edition, ed. James T. Como (San Francisco: Ignatius, 2005), 472, item G59.", "E. H. W. Meyerstein (1889-1952), an independent writer on the fringe of Oxford academic and literary life, had presumably written in response to Lewis’s poem “On the Latin of Milton’s <i>De</i> <i>idea Platonica</i>”, published in July 1945. See Lewis’s letter to Owen Barfield of 12 July 1945, CL2<i>,</i> 664, including note 64."]
+        notes: ["In Walter Hooper’s fourth and final bibliography this letter is incorrectly stated to be reprinted in the Supplement of <i>CL</i> 3. See Hooper, “A Bibliography of the Writings of C.S. Lewis” in <i>Remembering C.S. Lewis: Recollections of Those Who Knew Him,</i> 3<sup>rd</sup> edition, ed. James T. Como (San Francisco: Ignatius, 2005), 472, item G59.", "E. H. W. Meyerstein (1889-1952), an independent writer on the fringe of Oxford academic and literary life, had presumably written in response to Lewis’s poem “On the Latin of Milton’s <i>De</i> <i>idea Platonica</i>”, published in July 1945. See Lewis’s letter to Owen Barfield of 12 July 1945, CL2<i>,</i> 664, including note 64."]
     },
     {
         id: "n6kkv9",
@@ -342,7 +342,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "For <i>Witch Wood</i> specially I am always grateful; all that devilment sprouting up out of a beginning like Galt’s <i>Annals of the Parish.</i> That’s the way to do it.",
         type: "Letter",
-        notes: notes: ["No source is stated for this quotation, nor any indication that it is from a letter, or to whom. Wikipedia’s article on Buchan’s <i>Witch Wood</i> features this same quote, stating a later source: David Daniell, <i>The Interpreter’s House</i> (1975), 181-182. The novel was published in 1927 and John Buchan died on 11 February 1940."]
+        notes: ["No source is stated for this quotation, nor any indication that it is from a letter, or to whom. Wikipedia’s article on Buchan’s <i>Witch Wood</i> features this same quote, stating a later source: David Daniell, <i>The Interpreter’s House</i> (1975), 181-182. The novel was published in 1927 and John Buchan died on 11 February 1940."]
     },
     {
         id: "nshd7x",
@@ -366,7 +366,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "How can they (i.e. the gods) meet us face to face till we have faces? The idea was that a human being must become real before it can expect to receive any message from the superhuman; that is, it must be speaking with its own voice (not one of its borrowed voices), expressing its actual desires (not what it imagines that it desires), being for good or ill itself, not any mask, veil or <i>persona</i>.",
         type: "Letter",
-        notes: notes: ["Reprinted in Walter Hooper, <i>C.S. Lewis: A Companion & Guide</i> (New York: HarperCollins, 1996), 252 and Walter Hooper, “A Bibliography of the Writings of C.S. Lewis” in<i>Remembering C.S. Lewis: Recollections of Those Who Knew Him,</i> 3<sup>rd</sup> edition, ed. James T. Como (San Francisco: Ignatius, 2005), 472-473.", "In her <i>Letters to a Sister</i>, ed. Constance Babington Smith (London: Collins, 1964), p. 261n."]
+        notes: ["Reprinted in Walter Hooper, <i>C.S. Lewis: A Companion & Guide</i> (New York: HarperCollins, 1996), 252 and Walter Hooper, “A Bibliography of the Writings of C.S. Lewis” in<i>Remembering C.S. Lewis: Recollections of Those Who Knew Him,</i> 3<sup>rd</sup> edition, ed. James T. Como (San Francisco: Ignatius, 2005), 472-473.", "In her <i>Letters to a Sister</i>, ed. Constance Babington Smith (London: Collins, 1964), p. 261n."]
     },
     {
         id: "8n8fue",
@@ -522,7 +522,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[On reading a masque by Lings performed at Magdalen College in 1930:]<br><br>I have a very clear-cut idea of the difference between poetry and mere verse, and this is poetry beyond a doubt.",
         type: "Letter",
-        notes: notes: ["For Lings (1909-2005) see CL2, 1052-53, and Wikipedia. He read English under Lewis at Magdalen College, 1930-1932."]
+        notes: ["For Lings (1909-2005) see CL2, 1052-53, and Wikipedia. He read English under Lewis at Magdalen College, 1930-1932."]
     },
     {
         id: "pxqxte",
@@ -702,7 +702,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "I do feel very strongly the difficulty you raise, “If men fell, then man must be made of poor stuff, and why did God make him so?” But then I am always pulled up by realizing that when I am arguing this way I am actually denying freedom. We are saying, “If he fell he was made of poor stuff.” Does that imply “If he had been made of good stuff he could not have fallen”? If not the whole argument collapses: for if a creature made of good stuff <i>could</i> fall the fact of man’s falling does not prove he was made of bad stuff. If so (i.e. if it does imply this) then we are saying that a really good creature would be incapable of moral choice—which is almost saying, “A good creature means a creature incapable of real goodness.” For surely power to be good and to be bad go together, and when you remove one you remove the other? E.g. take away a creature’s sexuality and you have made not only chastity but unchastity impossible for it. Every new faculty opens up new possibilities both of good and of evil. I don’t think that we show any particular <i>personal</i> stupidity in forgetting this: the truth is that freedom and choice, though we all believe in them are strictly incomprehensible to the human mind. You start by admitting them: but when one tries to think of them one always lets them slip through one’s fingers.",
         type: "Letter",
-        notes: notes: ["In the Ignatius Press 2004 reprint, this letter can be found on pages 58-59.", "Purtill states the date as “August 15, 1941”, but the Wade Center’s catalogue gives August 13. Most likely one of the two is a misreading."]
+        notes: ["In the Ignatius Press 2004 reprint, this letter can be found on pages 58-59.", "Purtill states the date as “August 15, 1941”, but the Wade Center’s catalogue gives August 13. Most likely one of the two is a misreading."]
     },
     {
         id: "bbuwj5",
@@ -858,7 +858,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[Something of the spirit of informal Anglo-Saxon resides, perhaps, in a note that C.S. Lewis wrote to me in 1953 when I asked him if he had seen some lines of Anglo-Saxon verse printed in the personal column of <i>The Times</i> (9 March) to celebrate the publication of C.L. Wrenn’s edition of <i>Beowulf:</i>]<br><br>Giese. Onions me wisade. God wat þæt ic ne wrat þas word. To heanlic me þinceþ þæt Beowulfes leoþ sie on swincstapole gefæstnod.<br><br>[Burchfield’s translation: “Yes. Onions told me. God knows I did not write these words. It seems to me too shameful that the poem about Beowulf should have been placed in the ‘agony column’.”]",
         type: "Letter",
-        notes: notes: ["Chief editor of <i>Supplement to the Oxford English Dictionary</i>. This letter (actually a postcard) is in Old English. Two further letters to Burchfield are found below as items 560618 and 560626.", "Translation: “Yes. Onions told me. God knows I did not write these words. It seems to me too shameful that the poem about Beowulf should have been placed in the ‘agony column’.”"]
+        notes: ["Chief editor of <i>Supplement to the Oxford English Dictionary</i>. This letter (actually a postcard) is in Old English. Two further letters to Burchfield are found below as items 560618 and 560626.", "Translation: “Yes. Onions told me. God knows I did not write these words. It seems to me too shameful that the poem about Beowulf should have been placed in the ‘agony column’.”"]
     },
     {
         id: "7e6ayv",
@@ -1110,7 +1110,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "…the authorities of the castle […] all this, I imagine, is much what you expected—i.e. that you had the troops on the dash but in the excitement of the battle did not maneuver as well as we hoped. Don’t let it become a trauma! […] It signifies comparatively little.",
         type: "Letter",
-        notes: notes: ["Note in the margin of one of the weekly papers that Tynan wrote as Lewis’s student, 1945-48."]
+        notes: ["Note in the margin of one of the weekly papers that Tynan wrote as Lewis’s student, 1945-48."]
     },
     {
         id: "xpvh5t",
@@ -1506,7 +1506,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[{52} On being thanked for his books’ role in a conversion:]<br><br>Yours is at once the most beautiful and the most rational letter of this kind that I have received. I am almost alarmed by it–by the contrast between the sort of man I actually am and the sort of message I have in your case been used to transmit. However, I remember from the story of Balaam that even a donkey can be used for such purposes…<br><br>[{87-88} A passage from the same letter is re-quoted, but with a difference in <b>bold</b>:]<br><br>…the contrast between the sort of man I <b>admit I</b> am and the sort of message I have in your case {88} been used to transmit.",
         type: "Letter",
-        notes: notes: ["Date unknown, late 1940s."]
+        notes: ["Date unknown, late 1940s."]
     },
     {
         id: "zf9wnk",
@@ -1578,7 +1578,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "I have sometimes had to write letters hard from 8:30 to 11 o’clock before I could start my own work. Mostly to correspondents I have never seen. I expect most of my replies to them are useless: but every now and then people think one has helped them and so one dare not stop answering letters.",
         type: "Letter",
-        notes: notes: ["Reprinted in the UK edition of this book: William Griffin, <i>C.S. Lewis: The Authentic Voice</i> (Tring: Lion Publishing, 1988), 310.", "A shorter portion of the text was reprinted in <i>Seeking the Secret Place: The Spiritual Formation of C.S. Lewis</i> (Grand Rapids, MI: Brazos Press, 2004), 102: “I owed him a great deal. Everything he ever said to me was so simple that you might have thought it childish, but was always what was needed.”", "Actually on 3 March, 81 years old. A short biography is in CL2, 1015-1016."]
+        notes: ["Reprinted in the UK edition of this book: William Griffin, <i>C.S. Lewis: The Authentic Voice</i> (Tring: Lion Publishing, 1988), 310.", "A shorter portion of the text was reprinted in <i>Seeking the Secret Place: The Spiritual Formation of C.S. Lewis</i> (Grand Rapids, MI: Brazos Press, 2004), 102: “I owed him a great deal. Everything he ever said to me was so simple that you might have thought it childish, but was always what was needed.”", "Actually on 3 March, 81 years old. A short biography is in CL2, 1015-1016."]
     },
     {
         id: "97hshf",
@@ -1674,7 +1674,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Have been reading <i>Les liaisons dangereuses</i>. Wow what a book! Come to lunch on Friday (fish) and tell me about it.",
         type: "Letter",
-        notes: notes: ["The last portion, “like reading Mozart” etc., is given only in Griffin 1988, 410, who otherwise only paraphrases."]
+        notes: ["The last portion, “like reading Mozart” etc., is given only in Griffin 1988, 410, who otherwise only paraphrases."]
     },
     {
         id: "semxw6",
@@ -1722,7 +1722,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Modernists seem to me a far greater danger to Christianity than the atheists.",
         type: "Letter",
-        notes: notes: ["Citing from W. H. Lewis’s unpublished manuscript “C. S. Lewis: A Biography”."]
+        notes: ["Citing from W. H. Lewis’s unpublished manuscript “C. S. Lewis: A Biography”."]
     },
     {
         id: "7uhre4",
@@ -1734,7 +1734,7 @@ export const letters = [
         monthAndDay: "Summer",
         textProvided: "Congratulations on [<i>Urania</i>] being a Book of the Year for ’51. Whenever I re-read your poems, I blame myself for not re-reading them oftener […] All blessings. I will drink to your health (not “only with my eyes”) at lunch time.",
         type: "Letter",
-        notes: notes: ["The same excerpt is also reprinted in Don W. King, <i>Hunting the Unicorn: A Critical Biography of Ruth Pitter</i> (Kent, OH: Kent State University Press, 2008), 167.", "BodLib, MS. Eng. lett. c. 220/5, Fol. 104."]
+        notes: ["The same excerpt is also reprinted in Don W. King, <i>Hunting the Unicorn: A Critical Biography of Ruth Pitter</i> (Kent, OH: Kent State University Press, 2008), 167.", "BodLib, MS. Eng. lett. c. 220/5, Fol. 104."]
     },
     {
         id: "dyqmgq",
@@ -1806,7 +1806,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "REF.162/49.<br>Magdalen College, Oxford.<br>14th March 1949.<br><br>Dear Canon Smyth,<br><br>Whether Milton would have liked to be commemorated by a window in an Anglican church is a question! But I’ll ask my Solicitor to send you a small check.<br><br>About Pride: <i>Samson and Agonistes</i> 502-515 is the bit which, for me, shows that Milton finally saw through its subtlest form and definitely got beyond Stoicism. And thanks for the delicious Howler.<br><br>yours sincerely,<s>C.S. Lewis</s><br><br>sorry!<br><s>C.S. Lewis</s><br><br>sorry again<br>C.S. Lewis<br><br>Something radically wrong with this blotting paper!",
         type: "Letter",
-        notes: notes: ["Charles Smyth (1903-87), rector of St Margaret’s and canon of Westminster Abbey 1946-56."]
+        notes: ["Charles Smyth (1903-87), rector of St Margaret’s and canon of Westminster Abbey 1946-56."]
     },
     {
         id: "ax3y8c",
@@ -2286,7 +2286,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Lewis ceorl hateð gretan Coghill eorl luflice ond freondlice. Habbað me Mullaningas þæt leoþ Dymer ascended þæt þe ic him ær sende, forþon þe hie hit bycgan noldon. Hwæt lufað hie ma þa woruldlican speda þonne þa mærþe þære swœtan lare þa þe God me sealde. Forþam heora earsum is gearcod tintregstol wyrmum ond ator bærum eallum afylled a buton ende. Soþ is þæt nu is ah mæste þearfe rædes þines. Ne wat ic sweotole þa tid þinre sæfore. Fo[r]þon ic þe bebeode þæt þu me write. God ðe gehealde.<br><br>[Translation: Lewis the churl bids greeting to Coghill the earl gladly and in a friendly manner. Mullanings have returned to me the poem Dymer that I sent them recently, for they would not acquire it. Behold, they love worldly success more than the glory of the sweet story that God gave me. Therefore, a torture-seat all full of dragons and venom is prepared for their bare arses forever. Truly I am now in most need of your counsel. I do not know clearly the time of your sea voyage. Therefore I bid you that you write me. God keep you.]",
         type: "Letter",
-        notes: notes: ["Cf. Lewis’s memorandum of 6 March 1926: “Heinemann’s returned the MS. of Dymer on which I have been at work for several years.” <i>Collected Letters</i> II, 928-931."]
+        notes: ["Cf. Lewis’s memorandum of 6 March 1926: “Heinemann’s returned the MS. of Dymer on which I have been at work for several years.” <i>Collected Letters</i> II, 928-931."]
     },
     {
         id: "esy34u",
@@ -2634,7 +2634,7 @@ export const letters = [
         monthAndDay: "April",
         textProvided: "<i>substitutes</i><br><br>Burton. <i>Anatomy</i> Part 2. Sec. 3 Mem. 3 (<i>ad fin.</i> after quotation <i>esto quod es</i> and before <i>Parentes, patriam</i>)<br><br>“The earth yields nourishment to vegetables, sensible creatures feed on vegetables, both are substitutes to reasonable souls”",
         type: "Letter",
-        notes: notes: ["Year of origin 1934-1939 (Starr’s estimate).", "The quote is the first part of a longer sentence toward the end of section II.2.3 in Robert Burton’s <i>Anatomy of Melancholy</i> (1621), about halfway between the two briefly indicated Latin quotations (from Hesiod and Terence respectively). For <i>esto</i> read <i>este</i>."]
+        notes: ["Year of origin 1934-1939 (Starr’s estimate).", "The quote is the first part of a longer sentence toward the end of section II.2.3 in Robert Burton’s <i>Anatomy of Melancholy</i> (1621), about halfway between the two briefly indicated Latin quotations (from Hesiod and Terence respectively). For <i>esto</i> read <i>este</i>."]
     },
     {
         id: "386z7b",
@@ -2670,7 +2670,7 @@ export const letters = [
         monthAndDay: "April",
         textProvided: "April 29<sup>th</sup><br><br>My dear Onions,<br><br>Have you any idea why Gavin Douglas writes DEMING where he obviously means DEME (<i>Palice of Honour</i> Part 1 5<sup>th</sup> stanza from the end l. 3) and CLEPING where he must mean CLEPE(N) (Aen. Bk. VIII cap VI. l. 7) and INQUIRING in the previous chapter 4 lines from the end?<br><br>Yours<br>C.S. Lewis",
         type: "Letter",
-        notes: notes: ["Year of origin 1946-53 (Charlie Starr’s estimate)."]
+        notes: ["Year of origin 1946-53 (Charlie Starr’s estimate)."]
     },
     {
         id: "xaepbj",
@@ -2682,7 +2682,7 @@ export const letters = [
         monthAndDay: "April",
         textProvided: "Magdalen College, Oxford <br>Jan 12th<br><br>Dear Onions—(1.) I have foolishly promised to review Atkins for the Mag and had better not do him twice (2.) You are fully justified in snibbing me for the nones about <i>European Balladry,</i> but I now realise that what has made me procrastinate is my inability. I am quite unfit to review this book and can only apologize for wasting so much time. (3.) I ordered a new copy of it to be sent to you yesterday in place of the one which (as you two rightly suspected) I have marked,<br><br>Yours<br>C.S. Lewis",
         type: "Letter",
-        notes: notes: ["Year of origin 1944-47 (Charlie Starr’s estimate)."]
+        notes: ["Year of origin 1944-47 (Charlie Starr’s estimate)."]
     },
     {
         id: "t76y49",
@@ -2730,7 +2730,7 @@ export const letters = [
         monthAndDay: "April",
         textProvided: "My dear Onions,<br><br>These are my present troubles<br><br>MILK. In order to explain milk I have to posit <i>mioluc</i> remaining in certain dialects after it had become <i>meol(u)c</i> in others. In order to explain <i>mioluc</i> I have to posit <i>miluc</i><br><br>As against this I find <i>meolean</i> cited by Wright (OE 49) <i>not</i> as an example of i fractured to io later <i>eo,</i> but as an example of <i>e</i> immediately fractured to eo. Agreeably to this I find that N.E.D. gives a primitive <i>meluks</i>.× Am I entitled, then, to assume that the root entered OE both in the <i>mil-</i> form and in the <i>mel-</i>. ? And in the same way that <i>selbur</i> & <i>silbur,</i> <i>selc</i> & <i>silk</i> both existed in prehistoric O.E.?<br><br>SILF = SELF. The only way in which I can explain the forms here is by assuming<br><i>silf</i> > <i>siolf</i> (rare example of fracture before -LF) > seolf > self<br>> siolf (surviving in Northumbrian etc.) > silf.<br><br>As against this I find that Gothic is the only language that gives an <i>i-</i> form (<i>silba</i>) and that Gothic <i>i</i> ought normally to correspond to <i>e</i> in O.E. etc: also that Wright (O.E. 84.) cites <i>seolf</i> as an example of the fracture of <i>e.</i> In fact all the evidence before me is against an <i>original silf:</i> while an original <i>self</i> will reach <i>seolf</i> without going through the <i>siolf</i> stage which I need. (There is no hint in any authority of an <i>-i-</i> or <i>-j-</i> to turn <i>seolf</i> into <i>sielf</i> and thence <i>silf</i>.) Is it possible that, since many <i>-eo</i> words from <i>i</i> (<i>lirn</i> > <i>leorn</i>) etc had the intermediate <i>io</i> in certain dialects still retained, false <i>io</i> forms arose anologically [sic] even in the case of <i>eo</i> words from <i>e</i>? I take it, it is out of the question that <i>e</i> itself could ever pass through <i>io</i> to reach <i>eo</i>.<br><br>Yours<br>C.S. Lewis<br><br>P.S. It is perhaps interesting to note that neither <i>silf</i> nor <i>sylf</i> appears in the index of Wright’s OE, Wrights E.M.E., Wright’s N.E., Wylds <i>Historical Study of the Mother Tongue.</i> Wyld’s <i>Short History</i> has no index worth a −−. Nor has Lizzie’s O.E. grammar. <br><br>[The × is Lewis’s. It may refer to two lines of text on the <i>verso</i> side, the first of which is lost; the second reads:]<br><br>That is all plain sailing. But how does he get his original <i>sioluc, mioluc</i> etc.?",
         type: "Letter",
-        notes: notes: ["The × is Lewis’s. It may refer to two lines of text on the verso side, the first of which is lost; the second reads, “That is all plain sailing. But how does he get his original <i>sioluc, mioluc</i> etc.?”", "The <i>b</i> in this word and the next has a cross line at the top, as if it were a blend of <i>b</i> and <i>t</i>."]
+        notes: ["The × is Lewis’s. It may refer to two lines of text on the verso side, the first of which is lost; the second reads, “That is all plain sailing. But how does he get his original <i>sioluc, mioluc</i> etc.?”", "The <i>b</i> in this word and the next has a cross line at the top, as if it were a blend of <i>b</i> and <i>t</i>."]
     },
     {
         id: "ef9txu",
@@ -3018,7 +3018,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "7<br><br>lower level, as a pleasant “sentimental journey” I like it very well. The part about Sicily is really very jolly: and I like your monk with whom you had the drink. I should think it will be very successful: without prejudice to a severer work  [the words “and more” are crossed out after the word “work”] on the same subject later on. I will leave the gallies in my rooms in Magdalen and you can fetch them thence if I am out. Come up here and see me some afternoon. With many thanks<br><br>Yours<br>C.S. Lewis",
         type: "Letter",
-        notes: notes: ["Only the final page survives, numbered “7.”", "The words “and more” are crossed out after the word “work.”"]
+        notes: ["Only the final page survives, numbered “7.”", "The words “and more” are crossed out after the word “work.”"]
     },
     {
         id: "cs4zud",
@@ -3030,7 +3030,7 @@ export const letters = [
         monthAndDay: "April",
         textProvided: "Dear Mr Spearing, I gather I have been inflicted on you as a “supervisor”, so I suppose we ought to meet. Wd. next Friday at 12. suit you? Don’t bother replying if it would, yours sincerely C.S. Lewis",
         type: "Letter",
-        notes: notes: ["See also www.bonhams.com/auctions/2677. Bonhams was offering a set of four letters to Spearing. The present one was the only one visible online, and perhaps the shortest. For more online offers by different auction houses of what seems the same batch, see www. raptisrarebooks.com/product/c-s-lewis-autograph-letter-signed and www.abaa.org/book/ 1466334894. Of Lewis’s further letters, little can be transcribed with confidence from these sources; but some fragments are reproduced, with explanations, in Spearing’s 2022 article in <i>Journal of Inklings Studies</i>. See also letter fragment at 6108??"]
+        notes: ["See also www.bonhams.com/auctions/2677. Bonhams was offering a set of four letters to Spearing. The present one was the only one visible online, and perhaps the shortest. For more online offers by different auction houses of what seems the same batch, see www. raptisrarebooks.com/product/c-s-lewis-autograph-letter-signed and www.abaa.org/book/ 1466334894. Of Lewis’s further letters, little can be transcribed with confidence from these sources; but some fragments are reproduced, with explanations, in Spearing’s 2022 article in <i>Journal of Inklings Studies</i>. See also letter fragment at 6108??"]
     },
     {
         id: "hbu4x6",
@@ -3246,7 +3246,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[…Lewis’ reply of September 18, 1936, immediately set Welbon straight on the facts: Lewis was]<br><br>born in Belfast<br><br>[(he was not English) and was]<br><br>an Anglican Layman<br><br>[(he was not a Roman Catholic). But Lewis also took responsibility for]<br><br>the mistake which led you, and has led others, to make me a Papist<br><br>[due to his allegorical depiction of]<br><br>Mother Kirk.<br><br>[…After telling how his own journey to faith had been assisted by an Anthroposophist (Owen Barfield, whom he does not name), the Presbyterian George MacDonald, the Catholic Dante, and another unnamed Catholic (J.R.R. Tolkien), Lewis then explained to Welbon why he was]<br><br>at home<br><br>[with this ecclesiastical mish-mash:]<br><br>they are all alike ‘evangelical’ in the Pauline sense, all concerned with the ‘new creature,’ and also because they are all genuine supernaturalists.",
         type: "Letter",
-        notes: notes: ["Welbon, a Pennsylvania minister, wrote a review of <i>The Pilgrim’s Regress</i> which appeared in <i>The Presbyterian Guardian</i> of 22 June 1936. See Noll 2023, 105-107.", "Also quoted (partly) in Michael Ward, <i>Planet Narnia</i> (2008), 28."]
+        notes: ["Welbon, a Pennsylvania minister, wrote a review of <i>The Pilgrim’s Regress</i> which appeared in <i>The Presbyterian Guardian</i> of 22 June 1936. See Noll 2023, 105-107.", "Also quoted (partly) in Michael Ward, <i>Planet Narnia</i> (2008), 28."]
     },
     {
         id: "pu9xf5",
@@ -3415,5 +3415,34 @@ export const letters = [
         textProvided: "As from Magdalene College, Cambridge, 30/9/55<br><br>Dear Mr. Warren – Thank you (or your publisher?) very much for sending me <i>Bands</i> [sic] <i>of Angels</i>. I’m not so good on modern novels as on poems – which cuts both ways. For to say that I read yours to the end with much interest, even absorption, is to put it in a v. small class; on the other hand, you may say “What shd he know!” Technically it interested me v. much because I also have just been doing a first-person narrative thro’ the mouth of a woman. I think you have nearly everywhere succeeded in keeping the baritone out of her voice. The bit I’m doubtful about is the bridal scene on p. 237. I felt “No, no. This is how men think about womens’ bodies, not how they think about ours.” And where shd. your little barbarian have seen, & how cd. she have appreciated, statues? There is extraordinary power in Hamish’s reminiscences of his old life as a slaver – also the part in the swamps with Rau-Ru. The main theme (roughly “the death of America”?) builds up v. strong in the end: and I trust it is not too contrary to your aim if I smile wryly over a minor theme – sorry for poor Tobias, she’d have been awful to live with. I think you were wise (I had a similar problem myself) to attempt no pastiche and let Manty talk 20th. century English & use 20th. century powers of self-analysis all through. How well you <i>cd</i>. have done the pastiche can be seen from the deliciously Emersonian letters of the old father in law! – but who wants another <i>Esmond</i> (not that it’s very good even as pastiche – I’ve had pupils who cd. have aped Addison better). The external nature is, if anything, <i>too well</i> done – bombards one with more impressions than literature needs or than normal consciousness, in real life, lets through. But its great cheek to talk to you like this. Someday I must let you know how it goes on a second reading.<br><br>yrs. sincerely<br>C. S. Lewis",
         type: "Letter",
         notes: ["YCAL MSS 51/I, Box 39 f. 764", "Band of Angels (1955), a novel set in the American South before and during the Civil War. In 1957 it was made into a movie directed by Raoul Walsh."]
+    },
+    {
+        id: "fqpwer",
+        title: "Letter fragment to Stuart Barton Babbage (1 January 1943)",
+        printedIn: "eBay",
+        issueOrVolume: null,
+        pageRange: null,
+        year: 2026,
+        monthAndDay: "8 August",
+        textProvided: "Magdalen College, Oxford, January 1st 1943<br><br>Dear Padre Babbage<br><br>I find to my horror that I have given you a date which was not mine to give – had already promised to be at Hereford on April 10th. I cannot tell you how sorry I am to impose so much correspondence and arrangement on a busy man. Would it do if I came to you <i>after</i> Dodson instead of before – i.e. on 14th and 15th? Or was a week-end essential? If so April 3-4th or 17-18th would be poss-",
+        type: "Letter",
+        notes: [
+            "Babbage (1916-2012), an Australian Anglican clergyman, was a chaplain in the Royal Air Force 1942-1946. See his essay “To the Royal Air Force” in Keefe 1974.",
+            "“Narnia Author CS Lewis handwritten signed autograph letter Lion Witch Wardrobe”, sold 8 August 2026. No image of the second page was posted."
+        ]
+    },
+    {
+        id: "93qja4",
+        title: "Letter to S. Bowerson (25 June 1961)",
+        printedIn: "Adam Andrusier Autographs (via AbeBooks)",
+        issueOrVolume: null,
+        pageRange: null,
+        year: 2026,
+        monthAndDay: "May",
+        textProvided: "The Kilns, Headington Quarry, Oxford, 25 June 1961<br><br>Dear Readers<br><br>I can’t write to you all, so I am addressing this to S. Bowerson whose letter was at the top of the pile, and I hope he will pass this on to all the others. I am so glad you liked the Narnian stories and I enjoyed your nice letters and pictures. With very good wishes to all of you.<br><br>yours / C. S. Lewis",
+        type: "Letter",
+        notes: [
+            "Address on envelope: 1156 Alameda ST., Montery, California, U.S.A. Postmark 24 June 1961."
+        ]
     }
 ];
