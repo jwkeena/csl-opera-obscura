@@ -54,7 +54,7 @@ export const blurbs = [
     {
         id: "w8hfyf",
         title: "Blurb for Nancy Wilson Ross, <i>Time’s Corner</i> (London: Collins, 1953)",
-        printedIn: null,
+        printedIn: "Nancy Wilson Ross, <i>Time’s Corner</i> (London: Collins)",
         issueOrVolume: null,
         pageRange: null,
         year: 1953,

@@ -49,23 +49,23 @@ class App extends Component {
       formattedText.type = textsCopy[i].type;
       formattedText.title = textsCopy[i].title;
       formattedText.id = textsCopy[i].id; // stable unique id — used for the modal id (see Modal)
-      if (texts[i].printedIn) {
-        formattedText.reference = textsCopy[i].printedIn
-      }
+      // Build the reference from whatever fields are present. printedIn can be
+      // null (e.g. an online-only / archive source whose link lives in pageRange),
+      // so start from "" and only add a separator when there is already content —
+      // otherwise a null printedIn renders as the literal string "undefined".
+      let ref = texts[i].printedIn ? textsCopy[i].printedIn : "";
       if (texts[i].issueOrVolume) {
+        ref += (ref ? ", " : "") + textsCopy[i].issueOrVolume;
         if (texts[i].monthAndDay) {
-          formattedText.reference += ", " + textsCopy[i].issueOrVolume;
-          formattedText.reference += " (" + textsCopy[i].monthAndDay + ")";
-        } else {
-          formattedText.reference += ", " + textsCopy[i].issueOrVolume;
+          ref += " (" + textsCopy[i].monthAndDay + ")";
         }
-      }
-      if (!texts[i].issueOrVolume && texts[i].monthAndDay) {
-        formattedText.reference += " (" + textsCopy[i].monthAndDay + ")";
+      } else if (texts[i].monthAndDay) {
+        ref += (ref ? " " : "") + "(" + textsCopy[i].monthAndDay + ")";
       }
       if (texts[i].pageRange) {
-        formattedText.reference += ", " + textsCopy[i].pageRange;
+        ref += (ref ? ", " : "") + textsCopy[i].pageRange;
       }
+      formattedText.reference = ref;
       if (texts[i].textProvided !== false) {
         formattedText.textProvided = textsCopy[i].textProvided;
       } else {

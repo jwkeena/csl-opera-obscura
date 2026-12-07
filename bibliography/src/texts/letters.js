@@ -1542,7 +1542,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "What do you think of the following alliterative lines—as metre: the matter is unintelligible out of its context (After that you are pretty well bound to find something in it?)",
         type: "Letter",
-        notes: ["The note refers to Lewis’s poem “Artless and Ignorant.”", "Lewis lived at Hillsboro from August 1, 1922 to October 10-11, 1930. Therefore, the year he wrote this letter could be any year from 1923 to 1930. Both Lionel Adey and Charlie Starr have dated this letter to 1929 or 1930. See also King 2001, 294.", "This poem is published in <i>the Collected Poems of C. S. Lewis: A Critical Edition</i>, ed. Don W. King (2015), 222."]
+        notes: ["The note refers to Lewis’s poem “Artless and Ignorant.”", "Lewis lived at Hillsboro from August 1, 1922 to October 10-11, 1930. Therefore, the year he wrote this letter could be any year from 1923 to 1930. Both Lionel Adey and Charlie Starr have dated this letter to 1929 or 1930. See also Don W. King, <i>C.S. Lewis, Poet: The Legacy of His Poetic Impulse</i> (Kent, OH: Kent State University Press, 2001), 294.", "This poem is published in <i>the Collected Poems of C. S. Lewis: A Critical Edition</i>, ed. Don W. King (2015), 222."]
     },
     {
         id: "42y47p",
@@ -1674,7 +1674,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Have been reading <i>Les liaisons dangereuses</i>. Wow what a book! Come to lunch on Friday (fish) and tell me about it.",
         type: "Letter",
-        notes: ["The last portion, “like reading Mozart” etc., is given only in Griffin 1988, 410, who otherwise only paraphrases."]
+        notes: ["The last portion, “like reading Mozart” etc., is given only in William Griffin, <i>C.S. Lewis: The Authentic Voice</i> (Tring: Lion Publishing, 1988), 410, who otherwise only paraphrases."]
     },
     {
         id: "semxw6",
@@ -1686,7 +1686,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "Good. Dinner-bem-breakfast it is. Fri–Sat. 15–16 Nov, and most welcome you will be. J.",
         type: "Letter",
-        notes: ["<i>Sic</i> as quoted in Green & Hooper 2002; “bem” might be a typo for “bed”."]
+        notes: ["<i>Sic</i> as quoted in Roger Lancelyn Green & Walter Hooper, <i>C.S. Lewis: A Biography</i>, rev. ed. (London: HarperCollins, 2002); “bem” might be a typo for “bed”."]
     },
     {
         id: "3gvnmq",
@@ -2022,7 +2022,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "March 1931<br><br>My dear Harwood,<br><br>I am instructed to inform you that at a meeting of the walk committee held yesterday in the rooms of the Union Society Oxford, the following resolutions were passed:<br><br>1. That Mr. A.C. Harwood be created Lord of the Walks, with all feudalities appertaining thereto: i.e. <i>sac</i> and <i>soc, corvée, jus primae noctis</i> vel romanice, <i>droit de seigneur,* jus impune guitandi,</i> the high justice, the middle and the low.<br><br>2. That a petition be presented to the said Lord of the Walks on behalf of us his vassals, requesting permission to commute the said feudalities for rent or money payment: the said vassals to be declared, in return, free and delivered from all such services as the said feudalities imply. It is estimated that the said rent would amount to a sum between £5 and £6; the denomination of the said sum, notwithstanding, to rest in the last resort with the said Lord.<br><br>3. That the following resolution in rescript of the Sub-Committee for ethical problems be forwarded to the said Lord: “That it is the moral duty of the Lord of the Walks to grant the petition of his vassals for the commutation of his feudalities.”<br><br>4. That the Walk shall begin on the morning of Friday April 17th from Hay: and shall return to Hay through Builth, Rhayader, and New Radnor.<br><br>5. That the said Lord be humbly requested to notify his pleasure in this matter to the committee at his earliest convenience.<br><br><i>In nomine sanctae et individui trinitatis.</i><br><br>Of <i>course</i> you’ll come. Hoity toity. What has that Captain Field been about not to leave a period open.<br><br>Yrs.<br>C.S. Lewis.<br><br>* N.B. The said Lord, however, shall have no right to command the marriage of any of his vassals during the Walk.",
         type: "Letter",
-        notes: ["A single phrase from this letter (“Lord of the Walks”) was quoted by Walter Hooper in <i>C.S. Lewis: A Companion & Guide</i> (London: HarperCollins, 1996), 795.", "Hooper 1996, 795, seems to be dating this letter to 24 April 1931. This can’t be correct, since Lewis is proposing 17 April as the date on which their walk is to begin."]
+        notes: ["A single phrase from this letter (“Lord of the Walks”) was quoted by Walter Hooper in <i>C.S. Lewis: A Companion & Guide</i> (London: HarperCollins, 1996), 795.", "Walter Hooper, <i>C.S. Lewis: A Companion & Guide</i> (London: HarperCollins, 1996), 795, seems to be dating this letter to 24 April 1931. This can’t be correct, since Lewis is proposing 17 April as the date on which their walk is to begin."]
     },
     {
         id: "5fj9v4",
@@ -2046,7 +2046,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns<br><br>My dear Cecil,<br><br>Oh, very good. The poem I mean. I don’t know that a certain winter and Christmas sensation of hard white shell and hot crimson kernel has ever been better expressed (at least until I wrote this very sentence!). I like the “dawn sense” and the “knack to know the tide is past the slack” very much—and the following paragraph about the shepherds. Unless there’s some point I haven’t seen “common senses” (wh. I take it means merely the senses of ὁ τυχων, or αἱ τυχονσαι α θησεις ἰ) worries one by the suggestion of two inclement meanings; a) Commonsense b) “The Common Sense” of old psychology. By the way do you gain anything by the short lines at the end of para. 3?<br><br>Thank Laurence for his picture: I recognised the subject at once. (This is a naif eulogy: but sound as far as it goes, specially <i>in hac tenera aetate.</i>) I shall be on tour, converting the R.A.F., all next week, so I’m afraid there’s no chance of meeting. But at the end of next term (about March 13th) could we have another re-union at Magdalen? If we’re still alive and (in some ways more important) still civilians. I have to spend so much time away from home on work now that I can hardly ever be absent on pleasure as well. But I also am “hungry to see and hear you again.” If this won’t do mention any date you like (in term time—it’s impossible to have guests at the Kilns now) and <i>come.</i> I’ll have a book to send you soon. My duty to Daphne—and oh! talking of lay sermons I’ve got to address The Senior Wives Association (did you conceive there could be such a thing?) next term. Not <i>De Claris Mulieribus</i> but <i>ad claras mulieres.</i> It’s like penetrating the mysteries of the Bona Dea. Read John Galt if you want some good novels. Blessings on you, <br><br>Yours<br>Jack Lewis",
         type: "Letter",
-        notes: ["“On Famous Women”, a collection of biographies by Giovanni Boccaccio.", "The letter is written on one side of a large sheet of lined paper. The verso side is neither reproduced in Harwood 2007 nor shown by Bonhams, where the letter was for sale in 2005.", "Date based on Johnson 2014, 90."]
+        notes: ["“On Famous Women”, a collection of biographies by Giovanni Boccaccio.", "The letter is written on one side of a large sheet of lined paper. The verso side is neither reproduced in Harwood 2007 nor shown by Bonhams, where the letter was for sale in 2005.", "Date based on Bruce R. Johnson, “Scripture, Setting, and Audience in the RAF Talks of C.S. Lewis”, <i>Journal of Inklings Studies</i>, vol. 4/2 (October 2014), 90."]
     },
     {
         id: "ys9hna",
@@ -2226,7 +2226,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The MS. is perfectly ready, with the exception of the index, and can be sent by return of post if you will let me know the precise address you want it sent to.",
         type: "Letter",
-        notes: ["Kenneth Sisam (1887-1971), a medievalist, worked at Oxford University Press; see CL2, 167.", "A short fragment from this letter was published in Louis 2013, 406."]
+        notes: ["Kenneth Sisam (1887-1971), a medievalist, worked at Oxford University Press; see CL2, 167.", "A short fragment from this letter was published in Wm. Roger Louis (ed.), <i>The History of Oxford University Press</i>, vol. III, <i>1867-1970</i> (Oxford: Oxford University Press, 2013), 406."]
     },
     {
         id: "k2d98h",
@@ -2550,7 +2550,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[Proposing the title “The House of Busirane” instead of “The Allegorical Love Poem”:]<br><br>…if you think the original (and truthful) one too forbidding.",
         type: "Letter",
-        notes: ["Mulgan was an editor at Oxford University Press. This letter is partly quoted in Louis 2013.", "Lewis is referring to a slip of paper (also in OP684/4818) on which he wrote: 1. <i>Britomart</i> or The Allegorical Love Poem. 2. <i>The Baptism of the Gods</i>: a study of the Erotic Allegory of the Middle Ages 3. <i>Cupid Catechumenus</i>: an essay in the history of the medieval allegory of Love. 4. <i>The Age of Busirane</i> or the Allegorical Love Poem. The leaf referred to has the following text in Lewis’s handwriting: “<i>THE HOUSE OF BUSIRANE: an essay on the erotic allegory of the Middle Ages</i>”, followed by “C. S. Lewis / etc” and a general epigraph: “That wondrous sight faire Britomart amazd, / Ne seeing could her wonder satisfie, / But even more and more upon it gazd, / The whiles the passing brightnes her frail sences dazd. / <i>The Faerie Queene</i> III xi. 49.”", "Scribbled below this letter, probably by Mulgan, is the word “Impossible”, followed by some illegibles."]
+        notes: ["Mulgan was an editor at Oxford University Press. This letter is partly quoted in Wm. Roger Louis (ed.), <i>The History of Oxford University Press</i>, vol. III, <i>1867-1970</i> (Oxford: Oxford University Press, 2013).", "Lewis is referring to a slip of paper (also in OP684/4818) on which he wrote: 1. <i>Britomart</i> or The Allegorical Love Poem. 2. <i>The Baptism of the Gods</i>: a study of the Erotic Allegory of the Middle Ages 3. <i>Cupid Catechumenus</i>: an essay in the history of the medieval allegory of Love. 4. <i>The Age of Busirane</i> or the Allegorical Love Poem. The leaf referred to has the following text in Lewis’s handwriting: “<i>THE HOUSE OF BUSIRANE: an essay on the erotic allegory of the Middle Ages</i>”, followed by “C. S. Lewis / etc” and a general epigraph: “That wondrous sight faire Britomart amazd, / Ne seeing could her wonder satisfie, / But even more and more upon it gazd, / The whiles the passing brightnes her frail sences dazd. / <i>The Faerie Queene</i> III xi. 49.”", "Scribbled below this letter, probably by Mulgan, is the word “Impossible”, followed by some illegibles."]
     },
     {
         id: "3hzffs",
@@ -3210,7 +3210,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "The Kilns, Headington Quarry, Oxford<br>23/9/55<br><br>Dear Shephard [sic] (If we may drop the honorifics)<br><br>Thanks for yours of 17<sup>th.</sup> & enclosure. I’ve nothing to add to it except perhaps this; that references to other works shd. be workable for cheap texts as well as scholarly editions where both exist (e.g. reference to Malory shd. give Caxton’s Bk & cap. & Everyman vol. & p. as well as Vinaver). On p. 2. para. 5. perhaps for <i>In all other…chosen</i> read <i>so far as this limitation of length permits</i>, ? The text as it stands is a bit clumsy.<br><br>Yours<br>C.S. Lewis",
         type: "Letter",
-        notes: ["Shepherd was one of three young scholars constituting the Editorial Board of Nelson’s Medieval and Renaissance Library. The others were Derek S. Brewer (a former pupil of Lewis) and Eric G. Stanley. For more information see Beebe & Heck 2023."]
+        notes: ["Shepherd was one of three young scholars constituting the Editorial Board of Nelson’s Medieval and Renaissance Library. The others were Derek S. Brewer (a former pupil of Lewis) and Eric G. Stanley. For more information see Steve A. Beebe & Joel D. Heck, “C.S. Lewis’s Role as General Editor of <i>Nelson’s Medieval and Renaissance Library</i> Series”, <i>VII</i>, vol. 39 (2023), 13-46."]
     },
     {
         id: "jqczqv",
@@ -3246,7 +3246,7 @@ export const letters = [
         monthAndDay: null,
         textProvided: "[…Lewis’ reply of September 18, 1936, immediately set Welbon straight on the facts: Lewis was]<br><br>born in Belfast<br><br>[(he was not English) and was]<br><br>an Anglican Layman<br><br>[(he was not a Roman Catholic). But Lewis also took responsibility for]<br><br>the mistake which led you, and has led others, to make me a Papist<br><br>[due to his allegorical depiction of]<br><br>Mother Kirk.<br><br>[…After telling how his own journey to faith had been assisted by an Anthroposophist (Owen Barfield, whom he does not name), the Presbyterian George MacDonald, the Catholic Dante, and another unnamed Catholic (J.R.R. Tolkien), Lewis then explained to Welbon why he was]<br><br>at home<br><br>[with this ecclesiastical mish-mash:]<br><br>they are all alike ‘evangelical’ in the Pauline sense, all concerned with the ‘new creature,’ and also because they are all genuine supernaturalists.",
         type: "Letter",
-        notes: ["Welbon, a Pennsylvania minister, wrote a review of <i>The Pilgrim’s Regress</i> which appeared in <i>The Presbyterian Guardian</i> of 22 June 1936. See Noll 2023, 105-107.", "Also quoted (partly) in Michael Ward, <i>Planet Narnia</i> (2008), 28."]
+        notes: ["Welbon, a Pennsylvania minister, wrote a review of <i>The Pilgrim’s Regress</i> which appeared in <i>The Presbyterian Guardian</i> of 22 June 1936. See Mark A. Noll, <i>C.S. Lewis in America: Readings and Reception, 1935-1947</i> (Downer’s Grove: InterVarsity Press, 2023), 105-107.", "Also quoted (partly) in Michael Ward, <i>Planet Narnia</i> (2008), 28."]
     },
     {
         id: "pu9xf5",
@@ -3330,7 +3330,7 @@ export const letters = [
         monthAndDay: "April",
         textProvided: "Magdalen College<br/>Oxford<br/>Oct 8th [1943]<br/><br/>Dear Professor—Thank you very much indeed. I got back last night (from giving the Skemp lecture at Bristol) at 11.30 p.m. and read about half the book before turning in. I am delighted with it and, so far, in complete agreement. It come [sic] on top of a suspicion that had recently occurred to me in another context viz: that the commonest cause of bad criticism is one so simple we never suspect it—just not really knowing what happens in the book criticised! One finds it again and again. The basis of the criticism is really some previous critic & thus errors are perpetuated. I had already in a vaguer way taken your view about Falstaff and wondered how any one after the recruiting scene could believe in the idealized F. of modern criticism. But you make it much clearer: and I hadn’t grasped the full reasons for the difference between Pt. I and Pt. II. Your little inscription is over kind. Say rather that some happy fate intended that your book and Tillyard’s Elizabethan Outlook and my Preface shd. all independently & at the same time remind people of the Hierarchical principle. So if they don’t [61] know now, they’re inexcusable! What a pity Masefield wrote that little book! It is so well written that all its errors stick. With very many thanks,<br/><br/>Yours,<br/>C.S. Lewis",
         type: "Letter",
-        notes: ["Published as “Addison” in Lewis 1969, 154-168.", "John Masefield, <i>William Shakespeare</i> (1911)."]
+        notes: ["Published as “Addison” in C.S. Lewis, <i>Selected Literary Essays</i>, ed. Walter Hooper (Cambridge: Cambridge University Press, 1969), 154-168.", "John Masefield, <i>William Shakespeare</i> (1911)."]
     },
     {
         id: "4ssbsg",
@@ -3427,7 +3427,7 @@ export const letters = [
         textProvided: "Magdalen College, Oxford, January 1st 1943<br><br>Dear Padre Babbage<br><br>I find to my horror that I have given you a date which was not mine to give – had already promised to be at Hereford on April 10th. I cannot tell you how sorry I am to impose so much correspondence and arrangement on a busy man. Would it do if I came to you <i>after</i> Dodson instead of before – i.e. on 14th and 15th? Or was a week-end essential? If so April 3-4th or 17-18th would be poss-",
         type: "Letter",
         notes: [
-            "Babbage (1916-2012), an Australian Anglican clergyman, was a chaplain in the Royal Air Force 1942-1946. See his essay “To the Royal Air Force” in Keefe 1974.",
+            "Babbage (1916-2012), an Australian Anglican clergyman, was a chaplain in the Royal Air Force 1942-1946. See his essay “To the Royal Air Force” in Carolyn Keefe (ed.), <i>C.S. Lewis, Speaker & Teacher</i> (London: Hodder and Stoughton, 1974).",
             "“Narnia Author CS Lewis handwritten signed autograph letter Lion Witch Wardrobe”, sold 8 August 2026. No image of the second page was posted."
         ]
     },
@@ -3439,7 +3439,7 @@ export const letters = [
         pageRange: null,
         year: 2026,
         monthAndDay: "May",
-        textProvided: "The Kilns, Headington Quarry, Oxford, 25 June 1961<br><br>Dear Readers<br><br>I can’t write to you all, so I am addressing this to S. Bowerson whose letter was at the top of the pile, and I hope he will pass this on to all the others. I am so glad you liked the Narnian stories and I enjoyed your nice letters and pictures. With very good wishes to all of you.<br><br>yours / C. S. Lewis",
+        textProvided: "The Kilns, Headington Quarry, Oxford, 25 June 1961<br><br>Dear Readers<br><br>I can’t write to you all, so I am addressing this to S. Bowerson whose letter was at the top of the pile, and I hope he will pass this on to all the others. I am so glad you liked the Narnian stories and I enjoyed your nice letters and pictures. With very good wishes to all of you.<br><br>yours<br>C.S. Lewis",
         type: "Letter",
         notes: [
             "Address on envelope: 1156 Alameda ST., Montery, California, U.S.A. Postmark 24 June 1961."
